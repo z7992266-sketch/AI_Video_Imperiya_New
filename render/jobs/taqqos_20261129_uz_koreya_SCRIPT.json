@@ -1,0 +1,32 @@
+{
+ "name": "taqqos_20261129_uz_koreya",
+ "status": "SCRIPT ONLY - not voiced: ElevenLabs credits 318 left (120890/121208 used, reset 1 Dec 2026 03:05 Tashkent). Script ~690 chars needs more. Numbers marked VERIFY need the 2nd source checked before voicing.",
+ "format": "Taqqos 'Kim kuchli?' SUNDAY = O'ZBEKISTON vs DAVLAT (taqqos_brend.md rotation; growth.md 60-day rule - Janubiy Koreya not used in jobs/ history)",
+ "pair": "O'zbekiston vs Janubiy Koreya",
+ "theme": "yoshlar va aholi (new angle, not GDP)",
+ "voice": {"voice_id": "269BA7xEbcFPbGfqUFwe", "model": "eleven_v3", "generations_count": 1},
+ "hook_variants": [
+  {"text": "O'zbekiston Koreyadan to'rt yarim baravar katta. Lekin…", "score": 9},
+  {"text": "Koreyada har beshinchi odam pensioner. Bizda-chi?", "score": 8},
+  {"text": "99% odam bu savolga xato javob beradi.", "score": 6}
+ ],
+ "hook_used": "O'zbekiston Koreyadan to'rt yarim baravar katta. Lekin…",
+ "script": "O'zbekiston Koreyadan to'rt yarim baravar katta. Lekin hisob boshqacha chiqadi. Birinchi: maydon. O'zbekiston — to'rt yuz qirq to'qqiz ming kvadrat kilometr, Koreya — yuz ming. Bir nol, O'zbekiston. Ikkinchi: aholi. Koreya — ellik bir million, O'zbekiston — o'ttiz sakkiz million. Bir bir. Uchinchi: o'rtacha yosh. O'zbekistonda — yigirma to'qqiz, Koreyada — qirq oltidan oshgan. Yoshlik bizda: ikki bir. Eng qizig'i oxirida: Koreyada har beshinchi odam oltmish besh yoshdan katta. Bizda — har o'n beshinchi. Hisob: uch bir, O'zbekiston! Rozimisiz? Izohda yozing!",
+ "rounds": [
+  {"t": "MAYDON, KM²", "a": "O'zbekiston 448 978", "b": "Koreya 100 410", "win": "O'zbekiston", "src": "Wikipedia 'Uzbekistan'/'South Korea' · CIA World Factbook — VERIFY 2nd"},
+  {"t": "AHOLI, MLN", "a": "O'zbekiston ~38 (2026)", "b": "Koreya ~51,7 (2025 census)", "win": "Koreya", "src": "stat.uz / aholi.stat.uz (07.07.2026 infografika) · koreatimes.co.kr 28.07.2026 census — VERIFY exact figures"},
+  {"t": "O'RTACHA YOSH", "a": "O'zbekiston ~29", "b": "Koreya ~46", "win": "O'zbekiston (yoshroq)", "src": "stat.uz news 68610 · kun.uz 08.06.2026 · Korea: Statistics Korea / koreaherald.com — VERIFY"},
+  {"t": "65+ ULUSHI", "a": "O'zbekiston ~6-7%", "b": "Koreya 20%+ (2025)", "win": "O'zbekiston (yoshroq)", "src": "koreatimes.co.kr 04.01.2026 · upi.com 03.08.2026 · UZ: stat.uz — VERIFY UZ %; if UZ share differs, rewrite 'har o'n beshinchi'"}
+ ],
+ "visual_plan": "split screen frame 1: '4,5x KATTA' huge + both names, moving; scoreboard top-left (New Year tree top-right ok if score is left); palette this time teal+coral (change vs ep29); loop end = frame 1.",
+ "title": "O'zbekiston vs Janubiy Koreya: kim kuchli? ⚔️ #shorts #ozbekiston #koreya #taqqos",
+ "first_comment": "Koreyada har beshinchi odam 65 yoshdan katta — bu kuchmi yoki muammo? Siz qaysi tomondasiz? Izohda yozing 👇 Keyingi safar kimni taqqoslaylik?",
+ "sources": [
+  "https://stat.uz/en/press-center/news-of-committee/68610-zbekiston-a-olisining-rtacha-joshi-ancha-4",
+  "https://kun.uz/en/news/2026/06/08/statistics-committee-reveals-average-age-breakdown-across-uzbekistans-regions-4e2121",
+  "https://aholi.stat.uz/images/07.07.2026/infografika-eng_p54405.pdf",
+  "https://www.koreatimes.co.kr/southkorea/20260728/s-koreas-population-slightly-up-in-2025-on-immigration-census",
+  "https://www.koreatimes.co.kr/southkorea/society/20260104/over-20-of-koreans-65-and-older-in-2025-data",
+  "https://www.upi.com/Top_News/World-News/2026/08/03/elderly-population-exceeded-20/6731785279866/"
+ ]
+}
