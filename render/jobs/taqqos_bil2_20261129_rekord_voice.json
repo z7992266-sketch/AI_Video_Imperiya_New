@@ -1,0 +1,16 @@
+{
+ "template": "uz_tts",
+ "voice": "uz-UZ-SardorNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "gap": 0.22,
+ "segments": [
+  "Hisob — bir yuz qirq to'qqiz nol! Lekin avval to'rtta rekord.",
+  "Bir: ikki ming birinchi yil Avstraliya Amerika Samoasini o'ttiz bir nol yutgan.",
+  "Ikki: Hakan Shukur Mundialda o'n bir soniyada gol urgan.",
+  "Uch: bir ming to'qqiz yuz elliginchi yil Marakanada qariyb bir yuz yetmish to'rt ming muxlis yig'ilgan.",
+  "To'rt: ikki ming yigirma oltinchi yil Mundialda qirq sakkiz jamoa o'ynadi, O'zbekiston ilk bor!",
+  "Besh: Madagaskarda bir jamoa norozilik bildirib, o'z darvozasiga bir yuz qirq to'qqiz gol urgan!",
+  "Siz qaysi biriga ishonmadingiz? Izohda yozing!"
+ ]
+}
