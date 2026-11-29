@@ -1,0 +1,13 @@
+{
+ "template": "uz_tts",
+ "voice": "uz-UZ-SardorNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "gap": 0.3,
+ "segments": [
+  "Ayfonchimisiz yoki Samsungchimi? Hozir bilib olasiz.",
+  "Samsung bir yilda ko'proq telefon sotadi.",
+  "Lekin foydaning katta qismini Ayfon oladi.",
+  "Siz qaysi tomondasiz? Izohda yozing!"
+ ]
+}
