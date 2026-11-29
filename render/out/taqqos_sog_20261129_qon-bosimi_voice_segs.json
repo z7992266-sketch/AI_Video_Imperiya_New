@@ -1,0 +1,552 @@
+[
+{
+"i": 0,
+"text": "Bosimingiz baland bo'lsa ham, buni sezmasligingiz mumkin.",
+"s": 0.0,
+"e": 3.744,
+"words": [
+{
+"w": "Bosimingiz",
+"t0": 0.132,
+"t1": 0.655
+},
+{
+"w": "baland",
+"t0": 0.7,
+"t1": 1.007
+},
+{
+"w": "bo'lsa",
+"t0": 1.007,
+"t1": 1.325
+},
+{
+"w": "ham",
+"t0": 1.325,
+"t1": 1.53
+},
+{
+"w": "buni",
+"t0": 1.598,
+"t1": 1.814
+},
+{
+"w": "sezmasligingiz",
+"t0": 1.814,
+"t1": 2.552
+},
+{
+"w": "mumkin",
+"t0": 2.564,
+"t1": 2.927
+}
+]
+},
+{
+"i": 1,
+"text": "Jahon sog'liqni saqlash tashkiloti aytadi: ko'pincha hech qanday belgi bo'lmaydi. Bilishning yagona yo'li — o'lchash.",
+"s": 4.024,
+"e": 11.392,
+"words": [
+{
+"w": "Jahon",
+"t0": 4.156,
+"t1": 4.463
+},
+{
+"w": "sog'liqni",
+"t0": 4.497,
+"t1": 4.963
+},
+{
+"w": "saqlash",
+"t0": 4.963,
+"t1": 5.338
+},
+{
+"w": "tashkiloti",
+"t0": 5.338,
+"t1": 5.849
+},
+{
+"w": "aytadi",
+"t0": 5.849,
+"t1": 6.213
+},
+{
+"w": "ko'pincha",
+"t0": 6.315,
+"t1": 6.838
+},
+{
+"w": "hech",
+"t0": 6.838,
+"t1": 7.054
+},
+{
+"w": "qanday",
+"t0": 7.054,
+"t1": 7.36
+},
+{
+"w": "belgi",
+"t0": 7.36,
+"t1": 7.633
+},
+{
+"w": "bo'lmaydi",
+"t0": 7.633,
+"t1": 8.11
+},
+{
+"w": "Bilishning",
+"t0": 8.958,
+"t1": 9.333
+},
+{
+"w": "yagona",
+"t0": 9.367,
+"t1": 9.754
+},
+{
+"w": "yo'li",
+"t0": 9.754,
+"t1": 10.026
+},
+{
+"w": "o'lchash",
+"t0": 10.106,
+"t1": 10.56
+}
+]
+},
+{
+"i": 2,
+"text": "Birinchi maslahat: tuzni kamaytiring. Kuniga bir choy qoshiqdan kam tuz yetadi.",
+"s": 11.672,
+"e": 17.168,
+"words": [
+{
+"w": "Birinchi",
+"t0": 11.816,
+"t1": 12.134
+},
+{
+"w": "maslahat",
+"t0": 12.18,
+"t1": 12.669
+},
+{
+"w": "tuzni",
+"t0": 12.725,
+"t1": 13.078
+},
+{
+"w": "kamaytiring",
+"t0": 13.078,
+"t1": 13.646
+},
+{
+"w": "Kuniga",
+"t0": 14.458,
+"t1": 14.72
+},
+{
+"w": "bir",
+"t0": 14.754,
+"t1": 14.913
+},
+{
+"w": "choy",
+"t0": 14.913,
+"t1": 15.129
+},
+{
+"w": "qoshiqdan",
+"t0": 15.14,
+"t1": 15.606
+},
+{
+"w": "kam",
+"t0": 15.617,
+"t1": 15.845
+},
+{
+"w": "tuz",
+"t0": 15.867,
+"t1": 16.049
+},
+{
+"w": "yetadi",
+"t0": 16.061,
+"t1": 16.39
+}
+]
+},
+{
+"i": 3,
+"text": "Ikkinchi: harakat qiling. Ko'p kunlari o'ttiz daqiqa tez yurish bosimni pasaytirishga yordam berishi mumkin.",
+"s": 17.448,
+"e": 24.264,
+"words": [
+{
+"w": "Ikkinchi",
+"t0": 17.58,
+"t1": 17.955
+},
+{
+"w": "harakat",
+"t0": 18.08,
+"t1": 18.512
+},
+{
+"w": "qiling",
+"t0": 18.523,
+"t1": 18.807
+},
+{
+"w": "Ko'p",
+"t0": 19.632,
+"t1": 19.814
+},
+{
+"w": "kunlari",
+"t0": 19.848,
+"t1": 20.2
+},
+{
+"w": "o'ttiz",
+"t0": 20.223,
+"t1": 20.553
+},
+{
+"w": "daqiqa",
+"t0": 20.553,
+"t1": 20.928
+},
+{
+"w": "tez",
+"t0": 20.928,
+"t1": 21.155
+},
+{
+"w": "yurish",
+"t0": 21.166,
+"t1": 21.393
+},
+{
+"w": "bosimni",
+"t0": 21.393,
+"t1": 21.803
+},
+{
+"w": "pasaytirishga",
+"t0": 21.814,
+"t1": 22.462
+},
+{
+"w": "yordam",
+"t0": 22.462,
+"t1": 22.803
+},
+{
+"w": "berishi",
+"t0": 22.814,
+"t1": 23.087
+},
+{
+"w": "mumkin",
+"t0": 23.087,
+"t1": 23.439
+}
+]
+},
+{
+"i": 4,
+"text": "Uchinchi: har kuni ko'proq sabzavot va meva yeng.",
+"s": 24.544,
+"e": 27.904,
+"words": [
+{
+"w": "Uchinchi",
+"t0": 24.686,
+"t1": 25.038
+},
+{
+"w": "har",
+"t0": 25.209,
+"t1": 25.447
+},
+{
+"w": "kuni",
+"t0": 25.459,
+"t1": 25.641
+},
+{
+"w": "ko'proq",
+"t0": 25.641,
+"t1": 26.016
+},
+{
+"w": "sabzavot",
+"t0": 26.016,
+"t1": 26.481
+},
+{
+"w": "va",
+"t0": 26.493,
+"t1": 26.584
+},
+{
+"w": "meva",
+"t0": 26.584,
+"t1": 26.845
+},
+{
+"w": "yeng",
+"t0": 26.857,
+"t1": 27.118
+}
+]
+},
+{
+"i": 5,
+"text": "To'rtinchi: chekishni tashlang va yaxshi uxlang.",
+"s": 28.184,
+"e": 31.352,
+"words": [
+{
+"w": "To'rtinchi",
+"t0": 28.304,
+"t1": 28.77
+},
+{
+"w": "chekishni",
+"t0": 28.907,
+"t1": 29.35
+},
+{
+"w": "tashlang",
+"t0": 29.35,
+"t1": 29.782
+},
+{
+"w": "va",
+"t0": 29.793,
+"t1": 29.895
+},
+{
+"w": "yaxshi",
+"t0": 29.907,
+"t1": 30.202
+},
+{
+"w": "uxlang",
+"t0": 30.214,
+"t1": 30.566
+}
+]
+},
+{
+"i": 6,
+"text": "Beshinchi: bosimingizni muntazam o'lchab turing.",
+"s": 31.632,
+"e": 34.968,
+"words": [
+{
+"w": "Beshinchi",
+"t0": 31.764,
+"t1": 32.207
+},
+{
+"w": "bosimingizni",
+"t0": 32.366,
+"t1": 33.082
+},
+{
+"w": "muntazam",
+"t0": 33.082,
+"t1": 33.525
+},
+{
+"w": "o'lchab",
+"t0": 33.548,
+"t1": 33.889
+},
+{
+"w": "turing",
+"t0": 33.9,
+"t1": 34.173
+}
+]
+},
+{
+"i": 7,
+"text": "Diqqat! To'satdan kuchli bosh og'rig'i, ko'krakda og'riq, nafas qisilishi yoki ko'rish xiralashsa — darhol yuz uchga qo'ng'iroq qiling!",
+"s": 35.248,
+"e": 43.816,
+"words": [
+{
+"w": "Diqqat",
+"t0": 35.38,
+"t1": 35.766
+},
+{
+"w": "To'satdan",
+"t0": 36.693,
+"t1": 37.159
+},
+{
+"w": "kuchli",
+"t0": 37.182,
+"t1": 37.455
+},
+{
+"w": "bosh",
+"t0": 37.478,
+"t1": 37.705
+},
+{
+"w": "og'rig'i",
+"t0": 37.716,
+"t1": 38.148
+},
+{
+"w": "ko'krakda",
+"t0": 38.262,
+"t1": 38.762
+},
+{
+"w": "og'riq",
+"t0": 38.773,
+"t1": 39.171
+},
+{
+"w": "nafas",
+"t0": 39.239,
+"t1": 39.625
+},
+{
+"w": "qisilishi",
+"t0": 39.637,
+"t1": 40.068
+},
+{
+"w": "yoki",
+"t0": 40.08,
+"t1": 40.341
+},
+{
+"w": "ko'rish",
+"t0": 40.341,
+"t1": 40.671
+},
+{
+"w": "xiralashsa",
+"t0": 40.671,
+"t1": 41.159
+},
+{
+"w": "darhol",
+"t0": 41.284,
+"t1": 41.807
+},
+{
+"w": "yuz",
+"t0": 41.818,
+"t1": 42.0
+},
+{
+"w": "uchga",
+"t0": 42.023,
+"t1": 42.273
+},
+{
+"w": "qo'ng'iroq",
+"t0": 42.284,
+"t1": 42.75
+},
+{
+"w": "qiling",
+"t0": 42.75,
+"t1": 43.023
+}
+]
+},
+{
+"i": 8,
+"text": "Dori ichayotgan bo'lsangiz, shifokor tavsiyasini davom ettiring.",
+"s": 44.096,
+"e": 48.104,
+"words": [
+{
+"w": "Dori",
+"t0": 44.216,
+"t1": 44.489
+},
+{
+"w": "ichayotgan",
+"t0": 44.512,
+"t1": 45.035
+},
+{
+"w": "bo'lsangiz",
+"t0": 45.035,
+"t1": 45.614
+},
+{
+"w": "shifokor",
+"t0": 45.671,
+"t1": 46.137
+},
+{
+"w": "tavsiyasini",
+"t0": 46.137,
+"t1": 46.637
+},
+{
+"w": "davom",
+"t0": 46.637,
+"t1": 46.898
+},
+{
+"w": "ettiring",
+"t0": 46.91,
+"t1": 47.319
+}
+]
+},
+{
+"i": 9,
+"text": "Saqlab qo'ying va yaqiningizga yuboring!",
+"s": 48.384,
+"e": 51.168,
+"words": [
+{
+"w": "Saqlab",
+"t0": 48.504,
+"t1": 48.845
+},
+{
+"w": "qo'ying",
+"t0": 48.879,
+"t1": 49.209
+},
+{
+"w": "va",
+"t0": 49.209,
+"t1": 49.311
+},
+{
+"w": "yaqiningizga",
+"t0": 49.323,
+"t1": 49.936
+},
+{
+"w": "yuboring",
+"t0": 49.936,
+"t1": 50.368
+}
+]
+}
+]
