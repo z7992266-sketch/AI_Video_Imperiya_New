@@ -4,6 +4,7 @@
  "rate": "+10%",
  "pitch": "+0Hz",
  "gap": 0.28,
+ "rev": 2,
  "segments": [
   "Bosimingiz baland bo'lsa ham, buni sezmasligingiz mumkin.",
   "Jahon sog'liqni saqlash tashkiloti aytadi: ko'pincha hech qanday belgi bo'lmaydi. Bilishning yagona yo'li — o'lchash.",
