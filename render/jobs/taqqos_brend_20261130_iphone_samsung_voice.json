@@ -1,0 +1,15 @@
+{
+ "template": "uz_tts",
+ "voice": "uz-UZ-SardorNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "gap": 0.22,
+ "segments": [
+  "Samsung Epldan o'ttiz sakkiz yosh katta.",
+  "Birinchi ochko — Samsungga.",
+  "Ishchilar: Samsungda ikki yuz ellik to'qqiz ming, Eplda bir yuz oltmish olti ming. Ikki — nol.",
+  "Ikki ming yigirma beshda sotilgan telefonlar: Ayfon ikki yuz qirq sakkiz million, Samsung ikki yuz qirq bir million. Ikki — bir.",
+  "Eng qizig'i — yillik daromad: Epl to'rt yuz o'n olti milliard dollar, Samsung taxminan ikki yuz o'ttiz besh milliard. Ikki — ikki!",
+  "Hisob teng. Hal qiluvchi ovoz sizda: Ayfon yoki Samsung? Izohda yozing!"
+ ]
+}
