@@ -234,7 +234,7 @@ def round_layer(i, rt):
     # header
     hy = 300
     d.rounded_rectangle([70, hy, 330, hy + 70], 35, fill=GOLD)
-    d.text((200, hy + 35), f"{i + 1}-RAUND", font=font(BLACK, 44), fill=(35, 25, 5), anchor="mm")
+    d.text((200, hy + 35), f"{i + 1} / {len(ROUNDS)}", font=font(BLACK, 44), fill=(35, 25, 5), anchor="mm")
     d.text((356, hy + 35), R["t"], font=fit(R["t"], BLACK, 84, 650), fill=WHITE, anchor="lm")
     d.text((72, hy + 112), R["s"], font=fit(R["s"], B, 34, 930, 22), fill=GOLD, anchor="lm")
     g = eo((rt - COUNT0) / COUNT_D)                 # counter / bar progress

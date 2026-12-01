@@ -209,7 +209,7 @@ def frame(t):
     if t < INTRO:
         a = ease(t / 0.6)
         ctext(d, (540, 330), "KIM KUCHLI?", font(BLACK, 132), mix(NAVY, GOLD, a))
-        ctext(d, (540, 450), "6 ta raund · 6 ta raqam", font(SB, 40), mix(NAVY, GREY, a))
+        ctext(d, (540, 450), "6 ta taqqos · 6 ta raqam", font(SB, 40), mix(NAVY, GREY, a))
         off = int(lerp(-400, 0, ease(t / 0.8)))
         img.paste(UZF_L, (60 + off, 640), UZM_L)
         img.paste(TRF_L, (W - 60 - TRF_L.size[0] - off, 640), TRM_L)
