@@ -51,3 +51,4 @@ tl1130_sext3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Cross-
 tl1130_shz1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Shah-i-Zinda_01.jpg/1920px-Shah-i-Zinda_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 tl1130_shz2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Shah-i-Zinda_05.jpg/1920px-Shah-i-Zinda_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 tl1130_bib1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Bibi-Khanym_Mosque%2C_Samarkand.jpg/1920px-Bibi-Khanym_Mosque%2C_Samarkand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+taqqos30_narr.mp3 https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/g1uMjXB6iCLQBvoPsa6D/OkWLewGRFkKCp9yTps5M/content.mp3?Expires=1796115600&KeyName=assets-cdn-key-1&Signature=a7bwmDwwpc4zyzT-6SQj29LcRcw=
