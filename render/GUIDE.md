@@ -1,3 +1,5 @@
+> **SO'Z TAQIG'I (owner, 01.12.2026): Taqqos'da hech qachon "raund", "round", "jang" so'zlari ishlatilmaydi — ovozda, yozuvda, sarlavhada, tavsifda ham. Kategoriyalar o'z nomi bilan aytiladi.**
+
 > **HOOK 2.0 — DEKABR MONETIZATSIYA (owner, 01.12.2026: "longda va shortsda hookni kuchaytir, dekabr ichida monetizatsiyaga chiqishimiz kerak"). WINS over every older hook rule. Goal: 3 000 watch-hours on LONG videos (now ~900) → retention is everything.**
 > SHORTS (0–2 s decides everything):
 > - Frame 1 = the answer is hidden but the stakes are visible: both sides / the big number / the shocking image already on screen, moving. Max 5 words of on-screen text, ≥ 90 px, center-top safe area.

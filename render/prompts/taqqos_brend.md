@@ -17,6 +17,9 @@ Uzbek: Korzinka vs Makro · UzAuto (Chevrolet) vs Kia · Artel vs Samsung (Uzbek
 People: Elon Musk vs Jeff Bezos · Bill Gates vs Mark Zuckerberg · Amir Temur vs Napoleon (tarixiy raqamlar) · Ibn Sino vs Gippokrat · Jack Ma vs Jeff Bezos · Usain Bolt vs gepard (fun)
 NOT allowed: politicians in office, religious figures, sanctioned/controversial oligarchs, war/ethnic topics, private individuals.
 
+## WORDING RULE (owner, 01.12.2026: "kim kuchli raund demagin")
+NEVER say or write "raund", "round", "1-raund", "jang" or "bellashuv raundi" — not in the voice, captions, title, description or comments. Introduce each category by its own name only: "Daromad…", "Sotilgan telefonlar…", "Ishchilar soni…", "O'zbekistondagi narx…". Score updates are just numbers ("2 — 1"), no word before them.
+
 ## HOOK — the most important part (0–2 s)
 Frame 1 = split screen, both names huge, a shocking number already on screen, everything moving. First spoken line ≤ 8 words. Use one of these patterns (write 3 variants, score 1–10, take the best; rewrite if < 8):
 1. Contrast: "Samsung ko'proq sotadi. Pulni esa boshqasi oladi." 
