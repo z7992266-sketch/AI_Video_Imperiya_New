@@ -1,3 +1,19 @@
+> **HOOK 2.0 — DEKABR MONETIZATSIYA (owner, 01.12.2026: "longda va shortsda hookni kuchaytir, dekabr ichida monetizatsiyaga chiqishimiz kerak"). WINS over every older hook rule. Goal: 3 000 watch-hours on LONG videos (now ~900) → retention is everything.**
+> SHORTS (0–2 s decides everything):
+> - Frame 1 = the answer is hidden but the stakes are visible: both sides / the big number / the shocking image already on screen, moving. Max 5 words of on-screen text, ≥ 90 px, center-top safe area.
+> - First spoken words start at 0.0–0.3 s (no silence, no music intro). ≤ 7 words. Use a proven pattern from our own top Shorts ("O'zbekiston vs Rossiya: kim kuchli?" 301k, "Xitoy" 104k, "Hindiston" 100k): VERSUS + QUESTION, or a NUMBER that contradicts belief ("Samsung ko'proq sotadi, pulni esa Ayfon oladi"), or a DIRECT challenge ("99% odam xato javob beradi").
+> - Never start with: salom, bugun, keling, siz bilasizmi?, kanal nomi, logo, "1-qism".
+> - Pattern interrupt every 1.5–2.5 s (cut, zoom, counter, colour flash). Close the open question only in the last 3 s; the last frame loops into frame 1.
+> - Title ≤ 50 chars before hashtags, same promise as the hook, curiosity gap, no clickbait lies.
+> LONG (first 30 s decide the watch-hours):
+> - 0–5 s: cold open = the single most shocking number/image of the whole video + a question. No intro, no logo, no "assalomu alaykum, kanalimizga xush kelibsiz".
+> - 5–30 s: three promises ("…qanday kengaygani, kim to'lagani va eng hayratlanarlisi — oxirida") + why it matters to an Uzbek viewer. Viewer must know in 30 s exactly what they get.
+> - Every 60–90 s an open loop ("lekin bundan ham kattarog'i bor…"), every chapter ends on a mini-cliffhanger; the promised payoff only in the last 15 %.
+> - Length 10–14 min (more watch-hours) but cut every sentence that adds nothing; no slow pans > 6 s without new info.
+> - Last 20 s: end screen pointing to the NEXT long ("Endi Madina haqidagi videoni ko'ring") — never "videoni tugatdik".
+> - Thumbnail: 1 big number or 2 contrasting objects, ≤ 3 words, high contrast, readable at 160 px; title + thumbnail + first sentence = the same promise.
+> SELF-CHECK before posting (write it in the Telegram report): "Hook: <first line> | 0-s frame: <what is visible> | promise kept at: <mm:ss>". If any item is missing, rewrite before rendering.
+
 > **VAQTINCHALIK BEPUL OVOZ (owner, 29.11.2026: "elevendan kredit sotib olgunimizcha bo'ladi shu ovoz; iPhone emas Ayfon") — overrides the DIKTOR OVOZI rule ONLY while ElevenLabs credits are not enough for the job:** check account_get_usage first. If credits ≥ what the script needs → ElevenLabs 269BA7xEbcFPbGfqUFwe as always. If NOT → use the free Edge voice via template render/uz_tts.py: voice "uz-UZ-SardorNeural", rate "+10%", pitch "+0Hz" (job example render/jobs/ovoz_sinov_2b_sardor_tez.json; push the job to branch render, the Z7 Render workflow writes render/out/<name>_voice.mp3 + _segs.json with word timings). Never Madina, never mix two voices in one video.
 > FOREIGN WORDS IN EVERY UZBEK VOICE SCRIPT (both voices): write brands/names the way Uzbeks say them, in Uzbek Latin — "Ayfon" (not iPhone), "Samsung", "Koka-Kola", "Pepsi", "Makdonalds", "Nayk", "Adidas", "Telegram", "Vatsap", "Tesla", "Ilon Mask", "Jeff Bezos", "Pyatyorochka", "Perekryostok", "Korzinka". Word-by-word captions follow the voice script. Titles/description/hashtags may keep the original spelling (iPhone) for search.
 
