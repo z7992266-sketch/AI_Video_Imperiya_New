@@ -5,10 +5,10 @@ Data (vidIQ, 27 Nov): "O'zbekiston vs <davlat>: kim kuchli?" Shorts = almost all
 Also obey render/prompts/taqqos_growth.md (variety, loop, no whoosh) and the top of render/GUIDE.md (QA + HOOK block, voice rule, New Year tree, no < >).
 
 ## Rotation (by weekday, Asia/Tashkent)
-- Mon, Wed, Fri, Sat: BRAND vs BRAND
-- Tue: PERSON vs PERSON (famous, living or historical)
-- Thu: O'ZBEK BRAND vs GLOBAL/REGIONAL BRAND (Artel, UzAuto, Korzinka, Uzum, Payme/Click, Beeline/Ucell…)
-- Sun: O'ZBEKISTON vs DAVLAT (proven format; growth.md 60-day no-repeat rule)
+DATA (owner approved 2 Dec 2026): "O'zbekiston/Toshkent vs davlat/shahar" at 16:00–16:30 brings 10k–100k views per Short (Hindiston 100k, Indoneziya 44k, Pokiston 44k, Toshkent vs Moskva 30k); the first brand episode got 21. So countries/cities come back as the main format; brands stay only as a 4-episode test.
+- Mon, Wed, Fri, Sun: O'ZBEKISTON vs DAVLAT (proven format; growth.md 60-day no-repeat rule; prefer big audiences: neighbours, Turkic, Muslim, large diaspora countries)
+- Sat: TOSHKENT vs SHAHAR (Moskva done 28.11, Istanbul done 01.12; next: Olmaota, Dubay, Seul, Bishkek, Baku, Qozon, Tehron…)
+- Tue, Thu: BRAND TEST (Tue PERSON vs PERSON or BRAND vs BRAND, Thu O'ZBEK BRAND vs GLOBAL) — only until 4 test episodes are published after 2 Dec 2026. Then: if any of the 4 reached ≥ 3,000 views in 48 h keep Tue/Thu brands, else replace Tue/Thu with O'ZBEKISTON vs DAVLAT too and tell the owner in the Telegram report.
 Never repeat a pair within 60 days (Drive "Taqqos Brend log" + Metricool 7705124 titles).
 
 ## Topic queue (take the first unused; then invent of the same kind — famous, everyone has an opinion)
