@@ -1,0 +1,7 @@
+__pycache__/
+a/
+out/
+prev/
+*.wav
+*.mp3
+world.geojson
