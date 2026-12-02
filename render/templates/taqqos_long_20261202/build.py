@@ -260,7 +260,7 @@ def sc_scale(c, P, d):
                 txt(d, (cx2, base_y - h - 40), '4–5 qavat', font(XB, 40), fill=WH)
     a = ramp(t, 8.0, 0.6)
     txt(d, (W // 2, 140), "13 m  vs  601 m", font(BLK, 80), fill=WH, alpha=255 * ramp(t, 0.2, 0.5))
-    pill(d, (W // 2, 1000 - 80), "Tomonlari ~11 va ~12 m", font(XB, 42), bg=(6, 9, 10, 220), fg=SAND, alpha=255 * a)
+    pill(d, (W // 2, 250), "Tomonlari ~11 va ~12 m", font(XB, 42), bg=(6, 9, 10, 220), fg=SAND, alpha=255 * a)
     rank_badge(d, t, 9)
 
 def sc_question(c, P, d):
