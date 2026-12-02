@@ -1,1 +1,2 @@
-mk2_world.geojson https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson
+mia_fb1.png https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/9ps7WaHXrNYM2SYH9HlL/l9axYTUBEeQTz3KECvXl/content.png?Expires=1796198400&KeyName=assets-cdn-key-1&Signature=WYFTzk-rLXfB5I-x4vR5sPIukBM=
+mia_fb2.png https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/QBb1yzENjroFxX4NgCiV/fN6akT6n85dpsXb8ITcN/content.png?Expires=1796198400&KeyName=assets-cdn-key-1&Signature=ATPVasLlAc04BAAZhJ282B8Ffz8=
