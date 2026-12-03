@@ -1,0 +1,21 @@
+{
+ "name": "taqqos_brend_20261203_uzauto_kia",
+ "format": "Taqqos 'Kim kuchli?' BRAND TEST (Thu: O'zbek brend vs global) — brand test episode 1/4 after 2 Dec",
+ "pair": "UzAuto Motors (Chevrolet) vs KIA",
+ "voice": {"provider": "ElevenLabs", "voice_id": "269BA7xEbcFPbGfqUFwe", "model": "eleven_v3", "generations_count": 1, "tempo": 1.179, "pauses_trimmed_to": 0.14},
+ "hook_variants": [
+  {"text": "Kia yigirma baravar ko'p topadi. Lekin foydada-chi?", "score": 9},
+  {"text": "Shevrolechimisiz yoki Kiachimi? Hisob hozir chiqadi.", "score": 7},
+  {"text": "Kia yigirma baravar katta. Lekin g'olib aniq emas.", "score": 7}
+ ],
+ "hook_used": "Kia yigirma baravar ko'p topadi. Lekin foydada-chi?",
+ "categories": [
+  {"t": "YILLIK DAROMAD 2025", "kia": "$80 mlrd (KRW 114,1 trln)", "uzauto": "≈$4 mlrd (4,1)", "win": "KIA", "src": ["hyundaimotorgroup.com Kia 2025 annual results", "wardsauto.com", "kun.uz 10.06.2026", "uzdaily.uz 11.06.2026"]},
+  {"t": "YOSHI", "kia": "1944", "uzauto": "1992 (UzDaewooAuto)", "win": "KIA", "src": ["worldwide.kia.com heritage", "en.wikipedia.org/wiki/UzAuto_Motors", "lex.uz 05.11.1992 No 509"]},
+  {"t": "O'ZBEKISTONDA SOTUV 2025", "kia": "≈26 ming (25,7–25,9)", "uzauto": "355 ming (Chevrolet)", "win": "UzAuto", "src": ["uz.kursiv.media 14.01.2026", "focus2move.com", "kun.uz 23.01.2026"]},
+  {"t": "SOF FOYDA / 100 $ daromad 2025", "kia": "$6,6 (7 554,2 / 114 140,9 mlrd von)", "uzauto": "$8,3 (339,6 mln / ≈4,1 mlrd $)", "win": "UzAuto", "src": ["Kia IR 2025", "kun.uz, uzdaily.uz (UzAuto IFRS 2025)"]}
+ ],
+ "score": "2:2",
+ "build": "render/templates/taqqos_brend_20261203 (make.py + audio.py), newyear overlay top-right 125px",
+ "url": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/bd339a96263c58dc014665fae6c864eea4439d45/taqqos/taqqos_brend_20261203_uzauto_kia.mp4"
+}
