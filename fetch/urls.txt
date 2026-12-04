@@ -1,7 +1,4 @@
-halqa1204_aladhan.json https://api.aladhan.com/v1/asmaAlHusna
-halqa1204_wiki_en.txt https://en.wikipedia.org/w/index.php?title=Names_of_God_in_Islam&action=raw
-halqa1204_wiki_ar.txt https://ar.wikipedia.org/w/index.php?title=%D8%A3%D8%B3%D9%85%D8%A7%D8%A1_%D8%A7%D9%84%D9%84%D9%87_%D8%A7%D9%84%D8%AD%D8%B3%D9%86%D9%89&action=raw
-halqa1204_wiki_uz.txt https://uz.wikipedia.org/w/index.php?title=Asmoul_husno&action=raw
-halqa1204_tirmidhi3507.html https://sunnah.com/tirmidhi:3507
-halqa1204_bukhari2736.html https://sunnah.com/bukhari:2736
-halqa1204_muslim2677.html https://sunnah.com/muslim:2677
+halqa1204_v1.mp3 https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/qNpUIc3JU2rytHYkarJd/vMB2yoC4eGTgLqetpwyF/content.mp3?Expires=1796356800&KeyName=assets-cdn-key-1&Signature=J6hGcRFLb05GC1cOCr-ASi2Cw3U=
+halqa1204_v2.mp3 https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/uIjGKip1kHIOfQiL795l/EpxWxwd9yzFvxdfg2Rg0/content.mp3?Expires=1796356800&KeyName=assets-cdn-key-1&Signature=EWCiMG8RJRvSHgzyhBnYZe8P-H8=
+halqa1204_v3.mp3 https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/QdtzofZUAmEO0sXQcmE6/OHeSqGOnVTcocqf9DRom/content.mp3?Expires=1796356800&KeyName=assets-cdn-key-1&Signature=pkXqyNM_V6lwwh71p1i3R5120-A=
+halqa1204_v4.mp3 https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/eB7cdClyfzPOGMIB41l3/5ueZzExEl6J7FbX5ZuzL/content.mp3?Expires=1796356800&KeyName=assets-cdn-key-1&Signature=_HuNs-jkFfb1fug8e7iW81zPneQ=
