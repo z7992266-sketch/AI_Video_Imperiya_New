@@ -1,0 +1,18 @@
+import build as B
+from PIL import Image, ImageDraw, ImageFilter
+B.setup()
+im = B.frame(40.0)  # base: ring at item 1 (no card yet replaced below)
+im = B.bg().copy(); d = ImageDraw.Draw(im, 'RGBA')
+for (x, y, r, ph, sp) in B.STARS: d.ellipse((x-r, y-r, x+r, y+r), fill=(255, 245, 225, 170))
+rl = B.ring_layer(); rr = rl.rotate(0, resample=Image.BICUBIC)
+im.paste(rr, (int(B.CX - rl.size[0]/2), int(B.CY - rl.size[1]/2)), rr)
+em = B.emblem(); im.paste(em, (int(B.CX - em.size[0]/2), int(B.CY - em.size[1]/2 + 10)), em)
+L1 = B.text_layer([("99", 'x', 330, B.GOLD2, 0, False)], 760)
+L2 = B.text_layer([("GO'ZAL ISM", 'x', 120, B.WHITE, 0, False)], 860)
+L3 = B.text_layer([("أسماء الله الحسنى", 'arb', 96, B.GOLD, 0, True)], 860)
+im.paste(L1, (1480 - L1.size[0]//2, 60), L1)
+im.paste(L2, (1480 - L2.size[0]//2, 470), L2)
+im.paste(L3, (1480 - L3.size[0]//2, 640), L3)
+im = im.resize((1280, 720), Image.LANCZOS)
+im.save('thumb.jpg', quality=92)
+im.resize((160, 90), Image.LANCZOS).resize((480, 270), Image.NEAREST).save('/tmp/claude-0/thumb160.png')

@@ -1,0 +1,794 @@
+[
+{
+"n": 1,
+"ar": "الرَّحْمَنُ",
+"uz": "Ar-Rohman",
+"m": "Dunyoda barchaga mehribon",
+"en": "The Beneficent",
+"tr": "Ar Rahmaan"
+},
+{
+"n": 2,
+"ar": "الرَّحِيمُ",
+"uz": "Ar-Rohiym",
+"m": "Oxiratda mo'minlarga rahmli",
+"en": "The Merciful",
+"tr": "Ar Raheem"
+},
+{
+"n": 3,
+"ar": "الْمَلِكُ",
+"uz": "Al-Malik",
+"m": "Haqiqiy Podshoh",
+"en": "The King / Eternal Lord",
+"tr": "Al Malik"
+},
+{
+"n": 4,
+"ar": "الْقُدُّوسُ",
+"uz": "Al-Quddus",
+"m": "Har qanday nuqsondan pok",
+"en": "The Purest",
+"tr": "Al Quddus"
+},
+{
+"n": 5,
+"ar": "السَّلاَمُ",
+"uz": "As-Salom",
+"m": "Tinchlik va salomatlik beruvchi",
+"en": "The Source of Peace",
+"tr": "As Salaam"
+},
+{
+"n": 6,
+"ar": "الْمُؤْمِنُ",
+"uz": "Al-Mo'min",
+"m": "Omonlik beruvchi",
+"en": "The inspirer of faith",
+"tr": "Al Mu'min"
+},
+{
+"n": 7,
+"ar": "الْمُهَيْمِنُ",
+"uz": "Al-Muhaymin",
+"m": "Kuzatib, muhofaza qiluvchi",
+"en": "The Guardian",
+"tr": "Al Muhaymin"
+},
+{
+"n": 8,
+"ar": "الْعَزِيزُ",
+"uz": "Al-Aziz",
+"m": "Qudratli, g'olib",
+"en": "The Precious / The Most Mighty",
+"tr": "Al Azeez"
+},
+{
+"n": 9,
+"ar": "الْجَبَّارُ",
+"uz": "Al-Jabbor",
+"m": "Irodasini o'tkazuvchi, siniqni tuzatuvchi",
+"en": "The Compeller",
+"tr": "Al Jabbaar"
+},
+{
+"n": 10,
+"ar": "الْمُتَكَبِّرُ",
+"uz": "Al-Mutakabbir",
+"m": "Buyuklik faqat Unga xos",
+"en": "The Greatest",
+"tr": "Al Mutakabbir"
+},
+{
+"n": 11,
+"ar": "الْخَالِقُ",
+"uz": "Al-Xoliq",
+"m": "Yaratuvchi",
+"en": "The Creator",
+"tr": "Al Khaaliq"
+},
+{
+"n": 12,
+"ar": "الْبَارِئُ",
+"uz": "Al-Bori",
+"m": "Yo'qdan bor qiluvchi",
+"en": "The Maker of Order",
+"tr": "Al Baari"
+},
+{
+"n": 13,
+"ar": "الْمُصَوِّرُ",
+"uz": "Al-Musavvir",
+"m": "Shakl beruvchi",
+"en": "The Shaper of Beauty",
+"tr": "Al Musawwir"
+},
+{
+"n": 14,
+"ar": "الْغَفَّارُ",
+"uz": "Al-G'affor",
+"m": "Ko'p mag'firat qiluvchi",
+"en": "The Forgiving",
+"tr": "Al Ghaffaar"
+},
+{
+"n": 15,
+"ar": "الْقَهَّارُ",
+"uz": "Al-Qahhor",
+"m": "Hamma narsadan g'olib",
+"en": "The Subduer",
+"tr": "Al Qahhaar"
+},
+{
+"n": 16,
+"ar": "الْوَهَّابُ",
+"uz": "Al-Vahhob",
+"m": "Beminnat hadya qiluvchi",
+"en": "The Giver of All",
+"tr": "Al Wahhaab"
+},
+{
+"n": 17,
+"ar": "الرَّزَّاقُ",
+"uz": "Ar-Razzoq",
+"m": "Rizq beruvchi",
+"en": "The Sustainer",
+"tr": "Ar Razzaaq"
+},
+{
+"n": 18,
+"ar": "الْفَتَّاحُ",
+"uz": "Al-Fattoh",
+"m": "Eshiklarni ochuvchi",
+"en": "The Opener",
+"tr": "Al Fattaah"
+},
+{
+"n": 19,
+"ar": "الْعَلِيمُ",
+"uz": "Al-Aliym",
+"m": "Hamma narsani biluvchi",
+"en": "The Knower of all",
+"tr": "Al 'Aleem"
+},
+{
+"n": 20,
+"ar": "الْقَابِضُ",
+"uz": "Al-Qobiz",
+"m": "Rizqni tor qiluvchi",
+"en": "The Constrictor",
+"tr": "Al Qaabid"
+},
+{
+"n": 21,
+"ar": "الْبَاسِطُ",
+"uz": "Al-Bosit",
+"m": "Rizqni keng qiluvchi",
+"en": "The Reliever",
+"tr": "Al Baasit"
+},
+{
+"n": 22,
+"ar": "الْخَافِضُ",
+"uz": "Al-Xofiz",
+"m": "Pasaytiruvchi",
+"en": "The Abaser",
+"tr": "Al Khaafid"
+},
+{
+"n": 23,
+"ar": "الرَّافِعُ",
+"uz": "Ar-Rofi",
+"m": "Yuksaltiruvchi",
+"en": "The Exalter",
+"tr": "Ar Raafi'"
+},
+{
+"n": 24,
+"ar": "الْمُعِزُّ",
+"uz": "Al-Muizz",
+"m": "Izzat beruvchi",
+"en": "The Bestower of Honour",
+"tr": "Al Mu'iz"
+},
+{
+"n": 25,
+"ar": "الْمُذِلُّ",
+"uz": "Al-Muzill",
+"m": "Xor qiluvchi",
+"en": "The Humiliator",
+"tr": "Al Mudhil"
+},
+{
+"n": 26,
+"ar": "السَّمِيعُ",
+"uz": "As-Samiy",
+"m": "Hamma narsani eshituvchi",
+"en": "The Hearer of all",
+"tr": "As Samee'"
+},
+{
+"n": 27,
+"ar": "الْبَصِيرُ",
+"uz": "Al-Basiyr",
+"m": "Hamma narsani ko'ruvchi",
+"en": "The Seer of all",
+"tr": "Al Baseer"
+},
+{
+"n": 28,
+"ar": "الْحَكَمُ",
+"uz": "Al-Hakam",
+"m": "Hukm qiluvchi",
+"en": "The Judge",
+"tr": "Al Hakam"
+},
+{
+"n": 29,
+"ar": "الْعَدْلُ",
+"uz": "Al-Adl",
+"m": "Adolatli",
+"en": "The Just",
+"tr": "Al 'Adl"
+},
+{
+"n": 30,
+"ar": "اللَّطِيفُ",
+"uz": "Al-Latiyf",
+"m": "Lutfli, nozik ishlarni biluvchi",
+"en": "The Subtle One",
+"tr": "Al Lateef"
+},
+{
+"n": 31,
+"ar": "الْخَبِيرُ",
+"uz": "Al-Xobiyr",
+"m": "Har narsadan xabardor",
+"en": "The All Aware",
+"tr": "Al Khabeer"
+},
+{
+"n": 32,
+"ar": "الْحَلِيمُ",
+"uz": "Al-Haliym",
+"m": "Jazoga shoshilmaydigan",
+"en": "The Forebearing",
+"tr": "Al Haleem"
+},
+{
+"n": 33,
+"ar": "الْعَظِيمُ",
+"uz": "Al-Aziym",
+"m": "Ulug'",
+"en": "The Maginificent",
+"tr": "Al 'Azeem"
+},
+{
+"n": 34,
+"ar": "الْغَفُورُ",
+"uz": "Al-G'afur",
+"m": "Kechirimli",
+"en": "The Great Forgiver",
+"tr": "Al Ghafoor"
+},
+{
+"n": 35,
+"ar": "الشَّكُورُ",
+"uz": "Ash-Shakur",
+"m": "Ozgina amalga ko'p savob beruvchi",
+"en": "The Rewarder of Thankfulness",
+"tr": "Ash Shakoor"
+},
+{
+"n": 36,
+"ar": "الْعَلِيُّ",
+"uz": "Al-Aliyy",
+"m": "Oliy",
+"en": "The Highest",
+"tr": "Al 'Aliyy"
+},
+{
+"n": 37,
+"ar": "الْكَبِيرُ",
+"uz": "Al-Kabiyr",
+"m": "Buyuk",
+"en": "The Greatest",
+"tr": "Al Kabeer"
+},
+{
+"n": 38,
+"ar": "الْحَفِيظُ",
+"uz": "Al-Hafiyz",
+"m": "Saqlovchi",
+"en": "The Preserver",
+"tr": "Al Hafeez"
+},
+{
+"n": 39,
+"ar": "الْمُقِيتُ",
+"uz": "Al-Muqiyt",
+"m": "Har jonga quvvat va oziq beruvchi",
+"en": "The Nourisher",
+"tr": "Al Muqeet"
+},
+{
+"n": 40,
+"ar": "الْحَسِيبُ",
+"uz": "Al-Hasiyb",
+"m": "Hisob oluvchi, kifoya qiluvchi",
+"en": "The Reckoner",
+"tr": "Al Haseeb"
+},
+{
+"n": 41,
+"ar": "الْجَلِيلُ",
+"uz": "Al-Jaliyl",
+"m": "Ulug'vor",
+"en": "The Majestic",
+"tr": "Al Jaleel"
+},
+{
+"n": 42,
+"ar": "الْكَرِيمُ",
+"uz": "Al-Kariym",
+"m": "Karamli, saxiy",
+"en": "The Generous",
+"tr": "Al Kareem"
+},
+{
+"n": 43,
+"ar": "الرَّقِيبُ",
+"uz": "Ar-Roqiyb",
+"m": "Kuzatib turuvchi",
+"en": "The Watchful One",
+"tr": "Ar Raqeeb"
+},
+{
+"n": 44,
+"ar": "الْمُجِيبُ",
+"uz": "Al-Mujiyb",
+"m": "Duolarni ijobat qiluvchi",
+"en": "The Responder to Prayer",
+"tr": "Al Mujeeb "
+},
+{
+"n": 45,
+"ar": "الْوَاسِعُ",
+"uz": "Al-Vosi",
+"m": "Fazli keng",
+"en": "The All Comprehending",
+"tr": "Al Waasi'"
+},
+{
+"n": 46,
+"ar": "الْحَكِيمُ",
+"uz": "Al-Hakiym",
+"m": "Hikmatli",
+"en": "The Perfectly Wise",
+"tr": "Al Hakeem"
+},
+{
+"n": 47,
+"ar": "الْوَدُودُ",
+"uz": "Al-Vadud",
+"m": "Bandalarini sevuvchi",
+"en": "The Loving One",
+"tr": "Al Wudood"
+},
+{
+"n": 48,
+"ar": "الْمَجِيدُ",
+"uz": "Al-Majiyd",
+"m": "Sharafli",
+"en": "The Most Glorious One",
+"tr": "Al Majeed"
+},
+{
+"n": 49,
+"ar": "الْبَاعِثُ",
+"uz": "Al-Bois",
+"m": "Qayta tiriltiruvchi",
+"en": "The Resurrector",
+"tr": "Al Baa'ith"
+},
+{
+"n": 50,
+"ar": "الشَّهِيدُ",
+"uz": "Ash-Shahiyd",
+"m": "Hamma narsaga guvoh",
+"en": "The Witness",
+"tr": "Ash Shaheed"
+},
+{
+"n": 51,
+"ar": "الْحَقُّ",
+"uz": "Al-Haqq",
+"m": "Haq",
+"en": "The Truth",
+"tr": "Al Haqq"
+},
+{
+"n": 52,
+"ar": "الْوَكِيلُ",
+"uz": "Al-Vakiyl",
+"m": "Ish topshiriladigan Zot",
+"en": "The Trustee",
+"tr": "Al Wakeel"
+},
+{
+"n": 53,
+"ar": "الْقَوِيُّ",
+"uz": "Al-Qaviyy",
+"m": "Kuchli",
+"en": "The Possessor of all strength",
+"tr": "Al Qawiyy"
+},
+{
+"n": 54,
+"ar": "الْمَتِينُ",
+"uz": "Al-Matiyn",
+"m": "Mustahkam quvvat egasi",
+"en": "The Forceful",
+"tr": "Al Mateen"
+},
+{
+"n": 55,
+"ar": "الْوَلِيُّ",
+"uz": "Al-Valiyy",
+"m": "Do'st va yordamchi",
+"en": "The Protector",
+"tr": "Al Waliyy"
+},
+{
+"n": 56,
+"ar": "الْحَمِيدُ",
+"uz": "Al-Hamiyd",
+"m": "Maqtovga loyiq",
+"en": "The Praised",
+"tr": "Al Hameed"
+},
+{
+"n": 57,
+"ar": "الْمُحْصِي",
+"uz": "Al-Muhsiy",
+"m": "Hamma narsani sanab biluvchi",
+"en": "The Appraiser",
+"tr": "Al Muhsi"
+},
+{
+"n": 58,
+"ar": "الْمُبْدِئُ",
+"uz": "Al-Mubdi",
+"m": "Ilk bor yaratuvchi",
+"en": "The Originator",
+"tr": "Al Mubdi"
+},
+{
+"n": 59,
+"ar": "الْمُعِيدُ",
+"uz": "Al-Muiyd",
+"m": "Qaytadan yaratuvchi",
+"en": "The Restorer",
+"tr": "Al Mu'eed"
+},
+{
+"n": 60,
+"ar": "الْمُحْيِي",
+"uz": "Al-Muhyiy",
+"m": "Hayot beruvchi",
+"en": "The Giver of life",
+"tr": "Al Muhiy"
+},
+{
+"n": 61,
+"ar": "الْمُمِيتُ",
+"uz": "Al-Mumiyt",
+"m": "O'lim beruvchi",
+"en": "The Taker of life",
+"tr": "Al Mumeet"
+},
+{
+"n": 62,
+"ar": "الْحَيُّ",
+"uz": "Al-Hayy",
+"m": "Abadiy tirik",
+"en": "The Ever Living",
+"tr": "Al Haiyy"
+},
+{
+"n": 63,
+"ar": "الْقَيُّومُ",
+"uz": "Al-Qayyum",
+"m": "Hamma narsani tutib turuvchi",
+"en": "The Self Existing",
+"tr": "Al Qayyoom"
+},
+{
+"n": 64,
+"ar": "الْوَاجِدُ",
+"uz": "Al-Vojid",
+"m": "Istaganini topuvchi, behojat",
+"en": "The Finder",
+"tr": "Al Waajid"
+},
+{
+"n": 65,
+"ar": "الْمَاجِدُ",
+"uz": "Al-Mojid",
+"m": "Ulug'vor",
+"en": "The Glorious",
+"tr": "Al Maajid"
+},
+{
+"n": 66,
+"ar": "الْوَاحِدُ",
+"uz": "Al-Vohid",
+"m": "Yagona",
+"en": "The Only One",
+"tr": "Al Waahid"
+},
+{
+"n": 67,
+"ar": "الْأَحَدُ",
+"uz": "Al-Ahad",
+"m": "Bir, sherigi yo'q",
+"en": "The One",
+"tr": "Al Ahad"
+},
+{
+"n": 68,
+"ar": "الصَّمَدُ",
+"uz": "As-Somad",
+"m": "Hamma Unga muhtoj, U hech kimga muhtoj emas",
+"en": "The Supreme Provider",
+"tr": "As Samad"
+},
+{
+"n": 69,
+"ar": "الْقَادِرُ",
+"uz": "Al-Qodir",
+"m": "Kuchi yetuvchi",
+"en": "The Powerful",
+"tr": "Al Qaadir"
+},
+{
+"n": 70,
+"ar": "الْمُقْتَدِرُ",
+"uz": "Al-Muqtadir",
+"m": "Har narsaga to'liq qodir",
+"en": "The Creator of all power",
+"tr": "Al Muqtadir"
+},
+{
+"n": 71,
+"ar": "الْمُقَدِّمُ",
+"uz": "Al-Muqaddim",
+"m": "Oldinga suruvchi",
+"en": "The Expediter",
+"tr": "Al Muqaddim"
+},
+{
+"n": 72,
+"ar": "الْمُؤَخِّرُ",
+"uz": "Al-Muaxxir",
+"m": "Ortga qoldiruvchi",
+"en": "The Delayer",
+"tr": "Al Mu’akhir"
+},
+{
+"n": 73,
+"ar": "الأَوَّلُ",
+"uz": "Al-Avval",
+"m": "Boshlanishi yo'q Avval",
+"en": "The First",
+"tr": "Al Awwal"
+},
+{
+"n": 74,
+"ar": "الآخِرُ",
+"uz": "Al-Oxir",
+"m": "Oxiri yo'q Oxir",
+"en": "The Last",
+"tr": "Al Aakhir"
+},
+{
+"n": 75,
+"ar": "الظَّاهِرُ",
+"uz": "Az-Zohir",
+"m": "Dalillari ochiq-oshkor",
+"en": "The Manifest",
+"tr": "Az Zaahir"
+},
+{
+"n": 76,
+"ar": "الْبَاطِنُ",
+"uz": "Al-Botin",
+"m": "Ko'zlardan yashirin",
+"en": "The Hidden",
+"tr": "Al Baatin"
+},
+{
+"n": 77,
+"ar": "الْوَالِي",
+"uz": "Al-Voliy",
+"m": "Barcha ishlarni boshqaruvchi",
+"en": "The Governor",
+"tr": "Al Waali"
+},
+{
+"n": 78,
+"ar": "الْمُتَعَالِي",
+"uz": "Al-Mutaoliy",
+"m": "Har nuqsondan oliy",
+"en": "The Supreme One",
+"tr": "Al Muta’ali"
+},
+{
+"n": 79,
+"ar": "الْبَرُّ",
+"uz": "Al-Barr",
+"m": "Ehson qiluvchi",
+"en": "The Doer of Good",
+"tr": "Al Barr"
+},
+{
+"n": 80,
+"ar": "التَّوَّابُ",
+"uz": "At-Tavvob",
+"m": "Tavbalarni qabul qiluvchi",
+"en": "The Guide to Repentence",
+"tr": "At Tawwaab"
+},
+{
+"n": 81,
+"ar": "الْمُنْتَقِمُ",
+"uz": "Al-Muntaqim",
+"m": "Zolimlardan intiqom oluvchi",
+"en": "The Avenger",
+"tr": "Al Muntaqim"
+},
+{
+"n": 82,
+"ar": "الْعَفُوُّ",
+"uz": "Al-Afuvv",
+"m": "Gunohlarni o'chiruvchi",
+"en": "The Forgiver",
+"tr": "Al Afuww"
+},
+{
+"n": 83,
+"ar": "الرَّءُوفُ",
+"uz": "Ar-Rouf",
+"m": "O'ta shafqatli",
+"en": "The Clement",
+"tr": "Ar Ra’oof"
+},
+{
+"n": 84,
+"ar": "مَالِكُ الْمُلْكِ",
+"uz": "Molikul-mulk",
+"m": "Butun mulkning egasi",
+"en": "The Owner / Soverign of All",
+"tr": "Maalik Ul Mulk"
+},
+{
+"n": 85,
+"ar": "ذُو الْجَلاَلِ وَالإِكْرَامِ",
+"uz": "Zul-jaloli val-ikrom",
+"m": "Ulug'lik va karam sohibi",
+"en": "Possessor of Majesty and Bounty",
+"tr": "Dhu Al Jalaali Wa Al Ikraam"
+},
+{
+"n": 86,
+"ar": "الْمُقْسِطُ",
+"uz": "Al-Muqsit",
+"m": "Adolat bilan ish ko'ruvchi",
+"en": "The Equitable One",
+"tr": "Al Muqsit"
+},
+{
+"n": 87,
+"ar": "الْجَامِعُ",
+"uz": "Al-Jomi",
+"m": "Jamlovchi",
+"en": "The Gatherer",
+"tr": "Al Jaami'"
+},
+{
+"n": 88,
+"ar": "الْغَنِيُّ",
+"uz": "Al-G'aniyy",
+"m": "Behojat, boy",
+"en": "The Rich One",
+"tr": "Al Ghaniyy"
+},
+{
+"n": 89,
+"ar": "الْمُغْنِي",
+"uz": "Al-Mug'niy",
+"m": "Boy qiluvchi",
+"en": "The Enricher",
+"tr": "Al Mughi"
+},
+{
+"n": 90,
+"ar": "الْمَانِعُ",
+"uz": "Al-Mone",
+"m": "To'suvchi",
+"en": "The Preventer of harm",
+"tr": "Al Maani'"
+},
+{
+"n": 91,
+"ar": "الضَّارُّ",
+"uz": "Az-Zorr",
+"m": "Zarar faqat Uning izni bilan",
+"en": "The Creator of the harmful",
+"tr": "Ad Daaarr"
+},
+{
+"n": 92,
+"ar": "النَّافِعُ",
+"uz": "An-Nofe",
+"m": "Foyda beruvchi",
+"en": "The Bestower of Benefits",
+"tr": "An Naafi’"
+},
+{
+"n": 93,
+"ar": "النُّورُ",
+"uz": "An-Nur",
+"m": "Nur",
+"en": "The Light",
+"tr": "An Noor"
+},
+{
+"n": 94,
+"ar": "الْهَادِي",
+"uz": "Al-Hodiy",
+"m": "Hidoyat qiluvchi",
+"en": "The Guider",
+"tr": "Al Haadi"
+},
+{
+"n": 95,
+"ar": "الْبَدِيعُ",
+"uz": "Al-Badiy",
+"m": "Misli yo'q qilib yaratuvchi",
+"en": "The Originator",
+"tr": "Al Badi'"
+},
+{
+"n": 96,
+"ar": "الْبَاقِي",
+"uz": "Al-Boqiy",
+"m": "Abadiy qoluvchi",
+"en": "The Everlasting One",
+"tr": "Al Baaqi"
+},
+{
+"n": 97,
+"ar": "الْوَارِثُ",
+"uz": "Al-Voris",
+"m": "Hamma narsa Unga qoladi",
+"en": "The Inhertior",
+"tr": "Al Waarith"
+},
+{
+"n": 98,
+"ar": "الرَّشِيدُ",
+"uz": "Ar-Rashiyd",
+"m": "To'g'ri yo'lga boshlovchi",
+"en": "The Most Righteous Guide",
+"tr": "Ar Rasheed"
+},
+{
+"n": 99,
+"ar": "الصَّبُورُ",
+"uz": "As-Sobur",
+"m": "Sabrli",
+"en": "The Patient One",
+"tr": "As Saboor"
+}
+]

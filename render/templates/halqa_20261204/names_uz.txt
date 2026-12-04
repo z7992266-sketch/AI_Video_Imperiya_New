@@ -1,0 +1,99 @@
+Ar-Rohman|Dunyoda barchaga mehribon
+Ar-Rohiym|Oxiratda mo'minlarga rahmli
+Al-Malik|Haqiqiy Podshoh
+Al-Quddus|Har qanday nuqsondan pok
+As-Salom|Tinchlik va salomatlik beruvchi
+Al-Mo'min|Omonlik beruvchi
+Al-Muhaymin|Kuzatib, muhofaza qiluvchi
+Al-Aziz|Qudratli, g'olib
+Al-Jabbor|Irodasini o'tkazuvchi, siniqni tuzatuvchi
+Al-Mutakabbir|Buyuklik faqat Unga xos
+Al-Xoliq|Yaratuvchi
+Al-Bori|Yo'qdan bor qiluvchi
+Al-Musavvir|Shakl beruvchi
+Al-G'affor|Ko'p mag'firat qiluvchi
+Al-Qahhor|Hamma narsadan g'olib
+Al-Vahhob|Beminnat hadya qiluvchi
+Ar-Razzoq|Rizq beruvchi
+Al-Fattoh|Eshiklarni ochuvchi
+Al-Aliym|Hamma narsani biluvchi
+Al-Qobiz|Rizqni tor qiluvchi
+Al-Bosit|Rizqni keng qiluvchi
+Al-Xofiz|Pasaytiruvchi
+Ar-Rofi|Yuksaltiruvchi
+Al-Muizz|Izzat beruvchi
+Al-Muzill|Xor qiluvchi
+As-Samiy|Hamma narsani eshituvchi
+Al-Basiyr|Hamma narsani ko'ruvchi
+Al-Hakam|Hukm qiluvchi
+Al-Adl|Adolatli
+Al-Latiyf|Lutfli, nozik ishlarni biluvchi
+Al-Xobiyr|Har narsadan xabardor
+Al-Haliym|Jazoga shoshilmaydigan
+Al-Aziym|Ulug'
+Al-G'afur|Kechirimli
+Ash-Shakur|Ozgina amalga ko'p savob beruvchi
+Al-Aliyy|Oliy
+Al-Kabiyr|Buyuk
+Al-Hafiyz|Saqlovchi
+Al-Muqiyt|Har jonga quvvat va oziq beruvchi
+Al-Hasiyb|Hisob oluvchi, kifoya qiluvchi
+Al-Jaliyl|Ulug'vor
+Al-Kariym|Karamli, saxiy
+Ar-Roqiyb|Kuzatib turuvchi
+Al-Mujiyb|Duolarni ijobat qiluvchi
+Al-Vosi|Fazli keng
+Al-Hakiym|Hikmatli
+Al-Vadud|Bandalarini sevuvchi
+Al-Majiyd|Sharafli
+Al-Bois|Qayta tiriltiruvchi
+Ash-Shahiyd|Hamma narsaga guvoh
+Al-Haqq|Haq
+Al-Vakiyl|Ish topshiriladigan Zot
+Al-Qaviyy|Kuchli
+Al-Matiyn|Mustahkam quvvat egasi
+Al-Valiyy|Do'st va yordamchi
+Al-Hamiyd|Maqtovga loyiq
+Al-Muhsiy|Hamma narsani sanab biluvchi
+Al-Mubdi|Ilk bor yaratuvchi
+Al-Muiyd|Qaytadan yaratuvchi
+Al-Muhyiy|Hayot beruvchi
+Al-Mumiyt|O'lim beruvchi
+Al-Hayy|Abadiy tirik
+Al-Qayyum|Hamma narsani tutib turuvchi
+Al-Vojid|Istaganini topuvchi, behojat
+Al-Mojid|Ulug'vor
+Al-Vohid|Yagona
+Al-Ahad|Bir, sherigi yo'q
+As-Somad|Hamma Unga muhtoj, U hech kimga muhtoj emas
+Al-Qodir|Kuchi yetuvchi
+Al-Muqtadir|Har narsaga to'liq qodir
+Al-Muqaddim|Oldinga suruvchi
+Al-Muaxxir|Ortga qoldiruvchi
+Al-Avval|Boshlanishi yo'q Avval
+Al-Oxir|Oxiri yo'q Oxir
+Az-Zohir|Dalillari ochiq-oshkor
+Al-Botin|Ko'zlardan yashirin
+Al-Voliy|Barcha ishlarni boshqaruvchi
+Al-Mutaoliy|Har nuqsondan oliy
+Al-Barr|Ehson qiluvchi
+At-Tavvob|Tavbalarni qabul qiluvchi
+Al-Muntaqim|Zolimlardan intiqom oluvchi
+Al-Afuvv|Gunohlarni o'chiruvchi
+Ar-Rouf|O'ta shafqatli
+Molikul-mulk|Butun mulkning egasi
+Zul-jaloli val-ikrom|Ulug'lik va karam sohibi
+Al-Muqsit|Adolat bilan ish ko'ruvchi
+Al-Jomi|Jamlovchi
+Al-G'aniyy|Behojat, boy
+Al-Mug'niy|Boy qiluvchi
+Al-Mone|To'suvchi
+Az-Zorr|Zarar faqat Uning izni bilan
+An-Nofe|Foyda beruvchi
+An-Nur|Nur
+Al-Hodiy|Hidoyat qiluvchi
+Al-Badiy|Misli yo'q qilib yaratuvchi
+Al-Boqiy|Abadiy qoluvchi
+Al-Voris|Hamma narsa Unga qoladi
+Ar-Rashiyd|To'g'ri yo'lga boshlovchi
+As-Sobur|Sabrli
