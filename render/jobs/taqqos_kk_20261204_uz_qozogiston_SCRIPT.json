@@ -1,0 +1,24 @@
+{
+ "name": "taqqos_kk_20261204_uz_qozogiston",
+ "format": "Taqqos 'Kim kuchli?' (Fri: O'ZBEKISTON vs DAVLAT, taqqos_brend.md rotation)",
+ "pair": "O'zbekiston vs Qozog'iston",
+ "voice": {"provider": "ElevenLabs", "voice_id": "269BA7xEbcFPbGfqUFwe", "model": "eleven_v3", "generations_count": 1, "tempo": 1.08, "pauses_trimmed_to": 0.16},
+ "hook_variants": [
+  {"text": "Qozog'iston olti baravar katta. Lekin kim yutadi?", "score": 9},
+  {"text": "99% odam bu bahsda xato javob beradi.", "score": 6},
+  {"text": "Qozog'iston boyroq. Lekin hisob boshqacha chiqadi.", "score": 7}
+ ],
+ "hook_used": "Qozog'iston olti baravar katta. Lekin kim yutadi?",
+ "categories": [
+  {"t": "MAYDON", "uz": "0,45 mln km2", "kz": "2,7 mln km2", "win": "KZ", "src": ["en.wikipedia.org/wiki/Kazakhstan", "en.wikipedia.org/wiki/Uzbekistan"]},
+  {"t": "AHOLI 01.04.2026", "uz": "38,38 mln", "kz": "20,55 mln", "win": "UZ", "src": ["stat.uz 67794", "en.tengrinews.kz (BNS RK)"]},
+  {"t": "YaIM 2025", "uz": "$169 mlrd (revised, 13.11.2026)", "kz": "$306 mlrd", "win": "KZ", "src": ["kun.uz 13.11.2026", "daryo.uz 17.11.2026", "kun.uz 05.10.2026 (World Bank)", "qazinform.com"]},
+  {"t": "O'SISH 2025", "uz": "7,7%", "kz": "6,5%", "win": "UZ", "src": ["stat.uz", "fergana.agency", "primeminister.kz", "astanatimes.com"]},
+  {"t": "JAHON CHEMPIONATI 2026", "uz": "qatnashdi", "kz": "yo'q", "win": "UZ", "src": ["eurasianet.org", "intellinews.com"]}
+ ],
+ "score": "3:2 (UZ)",
+ "palette": "green vs sky-blue, Am-F-C-G 124 bpm",
+ "build": "render/templates/taqqos_kk_20261204 (make.py + audio.py), newyear overlay top-right 125px, -14.7 LUFS / -1.8 dBTP",
+ "url": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/7680e88c4d94779746ef4b534e72788648a5eb89/taqqos/taqqos_kk_20261204_uz_qozogiston.mp4",
+ "metricool_id": 453539426
+}
