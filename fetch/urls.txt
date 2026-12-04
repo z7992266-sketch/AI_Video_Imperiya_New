@@ -1,2 +1,7 @@
-brend1203_voice.mp3 https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/rEuQhZo4SUQjGmlIgdeg/mTj0yr7eH2UdUNntH6I4/content.mp3?Expires=1796277600&KeyName=assets-cdn-key-1&Signature=dF3rF1D3oNiyfDgFXN1anZh3jmA=
-mega1203_line_voice.mp3 https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/vT4d4dlITKFfXRUyfKpD/8cJHv34tmldxkX26drqi/content.mp3?Expires=1796288400&KeyName=assets-cdn-key-1&Signature=y1Ct2J76zbWQYvafqzxSihUdxyI=
+halqa1204_aladhan.json https://api.aladhan.com/v1/asmaAlHusna
+halqa1204_wiki_en.txt https://en.wikipedia.org/w/index.php?title=Names_of_God_in_Islam&action=raw
+halqa1204_wiki_ar.txt https://ar.wikipedia.org/w/index.php?title=%D8%A3%D8%B3%D9%85%D8%A7%D8%A1_%D8%A7%D9%84%D9%84%D9%87_%D8%A7%D9%84%D8%AD%D8%B3%D9%86%D9%89&action=raw
+halqa1204_wiki_uz.txt https://uz.wikipedia.org/w/index.php?title=Asmoul_husno&action=raw
+halqa1204_tirmidhi3507.html https://sunnah.com/tirmidhi:3507
+halqa1204_bukhari2736.html https://sunnah.com/bukhari:2736
+halqa1204_muslim2677.html https://sunnah.com/muslim:2677
