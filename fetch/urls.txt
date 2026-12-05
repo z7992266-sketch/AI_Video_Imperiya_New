@@ -1,1 +1,2 @@
 kk1205_voice.mp3 https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/O8K1HpdreZY6xyX4eUDP/i9S19i4b13C0kA17Lc2V/content.mp3?Expires=1796450400&KeyName=assets-cdn-key-1&Signature=EhW_jcb4iPInP5ihRUgST3954IE=
+taqqos31_narr.mp3 https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/rXcRFbROAojRjcFHf1SF/QABpDlMVKHQu3YfpHNxp/content.mp3?Expires=1796461200&KeyName=assets-cdn-key-1&Signature=XqtyAQMM6gEv5i_erP_hiaTD8pY=
