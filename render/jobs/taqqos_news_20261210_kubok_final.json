@@ -1,0 +1,9 @@
+{
+ "template": "kubokmix",
+ "video": "render/assets/taqqos_news_20261210_kubok_final/vid.mp4",
+ "bed": "render/assets/taqqos_news_20261210_kubok_final/bed.wav",
+ "voice": "https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/PdYMdD2orUIKZBP9mMeY/tHcOMg3vQIAMJJMDxh0w/content.mp3?Expires=1796932800&KeyName=assets-cdn-key-1&Signature=DVbSE9kewfvJbe7omd3W7NY4EBI=",
+ "tempo": 1.12,
+ "voice_start": 0.0,
+ "thumb_t": 1.0
+}
