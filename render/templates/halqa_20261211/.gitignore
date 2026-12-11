@@ -1,0 +1,11 @@
+# build intermediates (finals hosted on fetch-media fetch/out/taqqos_halqa_asmaulhusna_20261204*)
+*.mp4
+*.wav
+*.log
+cat.txt
+prev/
+qa/
+__pycache__/
+prev2/
+prev3/
+done.txt
