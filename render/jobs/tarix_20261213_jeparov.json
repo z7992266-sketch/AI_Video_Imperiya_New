@@ -1,0 +1,853 @@
+{
+ "name": "tarix_20261213_jeparov",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "grade": "cinematic",
+ "transition": "auto",
+ "transition_dur": 0.12,
+ "sfx": false,
+ "scenes": [
+  {
+   "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/6bfc24d1b40bf1db6a4190a60f6d5f2179d7a426/fetch/out/cm23i_dj1.jpg",
+   "type": "image",
+   "dur": 4.6,
+   "move": "in",
+   "fit": "blur"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/6bfc24d1b40bf1db6a4190a60f6d5f2179d7a426/fetch/out/cm23i_celeb.jpg",
+   "type": "image",
+   "dur": 4.2,
+   "move": "right",
+   "fit": "fill"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/6bfc24d1b40bf1db6a4190a60f6d5f2179d7a426/fetch/out/cm23i_pk0.jpg",
+   "type": "image",
+   "dur": 4.4,
+   "move": "left",
+   "fit": "fill"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/6bfc24d1b40bf1db6a4190a60f6d5f2179d7a426/fetch/out/cm23i_pk3.jpg",
+   "type": "image",
+   "dur": 5.3,
+   "move": "out",
+   "fit": "fill"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/6bfc24d1b40bf1db6a4190a60f6d5f2179d7a426/fetch/out/cm23i_dj2.jpg",
+   "type": "image",
+   "dur": 5.0,
+   "move": "in",
+   "fit": "blur"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/6bfc24d1b40bf1db6a4190a60f6d5f2179d7a426/fetch/out/cm23i_fan.jpg",
+   "type": "image",
+   "dur": 2.9,
+   "move": "up",
+   "fit": "fill"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/6bfc24d1b40bf1db6a4190a60f6d5f2179d7a426/fetch/out/cm23i_welc.jpg",
+   "type": "image",
+   "dur": 3.6,
+   "move": "right",
+   "fit": "fill"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/6bfc24d1b40bf1db6a4190a60f6d5f2179d7a426/fetch/out/cm23i_t11.jpg",
+   "type": "image",
+   "dur": 5.0,
+   "move": "in",
+   "fit": "blur"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/6bfc24d1b40bf1db6a4190a60f6d5f2179d7a426/fetch/out/cm23i_pk19.jpg",
+   "type": "image",
+   "dur": 5.0,
+   "move": "out",
+   "fit": "fill"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/6bfc24d1b40bf1db6a4190a60f6d5f2179d7a426/fetch/out/cm23i_dj1.jpg",
+   "type": "image",
+   "dur": 4.0,
+   "move": "left",
+   "fit": "fill"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/6bfc24d1b40bf1db6a4190a60f6d5f2179d7a426/fetch/out/cm23i_prep.jpg",
+   "type": "image",
+   "dur": 4.5,
+   "move": "left",
+   "fit": "fill"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/6bfc24d1b40bf1db6a4190a60f6d5f2179d7a426/fetch/out/cm23i_dj2.jpg",
+   "type": "image",
+   "dur": 4.0,
+   "move": "out",
+   "fit": "fill"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/6bfc24d1b40bf1db6a4190a60f6d5f2179d7a426/fetch/out/cm23i_dj1.jpg",
+   "type": "image",
+   "dur": 4.0,
+   "move": "in",
+   "fit": "blur"
+  }
+ ],
+ "hook": {
+  "text": "2008 VA 2011",
+  "dur": 2.5,
+  "color": "#FFD54F",
+  "pos": 0.2,
+  "size": 130
+ },
+ "voice": {
+  "src": "https://raw.githubusercontent.com/z7992266-sketch/AI_Video_Imperiya_New/fetch-media/fetch/out/tarix7_narr_1213.mp3",
+  "start": 0,
+  "volume": 1.2
+ },
+ "music": {
+  "gen": "calm",
+  "volume": 0.15,
+  "duck": true
+ },
+ "sfx_events": [
+  {
+   "t": 8.86,
+   "type": "tick",
+   "volume": 0.5
+  },
+  {
+   "t": 18.51,
+   "type": "tick",
+   "volume": 0.5
+  },
+  {
+   "t": 29.98,
+   "type": "tick",
+   "volume": 0.5
+  }
+ ],
+ "texts": [
+  {
+   "t0": 2.6,
+   "t1": 8.6,
+   "text": "OSIYODA ENG YAXSHISI: 2 MARTA",
+   "pos": 0.72,
+   "size": 60,
+   "color": "#FFD54F",
+   "pop": true
+  },
+  {
+   "t0": 8.86,
+   "t1": 11.4,
+   "text": "1. BOSHLANISH",
+   "pos": 0.14,
+   "size": 84,
+   "color": "#FFFFFF",
+   "pop": true
+  },
+  {
+   "t0": 11.1,
+   "t1": 14.3,
+   "text": "1982, CHIRCHIQ",
+   "pos": 0.72,
+   "size": 62,
+   "color": "#FFD54F",
+   "pop": true
+  },
+  {
+   "t0": 14.4,
+   "t1": 18.3,
+   "text": "NAVBAHOR → PAXTAKOR",
+   "pos": 0.72,
+   "size": 62,
+   "color": "#FFD54F",
+   "pop": true
+  },
+  {
+   "t0": 18.51,
+   "t1": 21.0,
+   "text": "2. 2008",
+   "pos": 0.14,
+   "size": 84,
+   "color": "#FFFFFF",
+   "pop": true
+  },
+  {
+   "t0": 21.0,
+   "t1": 26.3,
+   "text": "AFC YIL FUTBOLCHISI 2008",
+   "pos": 0.72,
+   "size": 58,
+   "color": "#FFD54F",
+   "pop": true
+  },
+  {
+   "t0": 26.4,
+   "t1": 29.9,
+   "text": "KOREYA → SAUDIYA ARABISTONI",
+   "pos": 0.72,
+   "size": 56,
+   "color": "#FFFFFF",
+   "pop": true
+  },
+  {
+   "t0": 29.98,
+   "t1": 32.5,
+   "text": "3. 2011",
+   "pos": 0.14,
+   "size": 84,
+   "color": "#FFFFFF",
+   "pop": true
+  },
+  {
+   "t0": 32.5,
+   "t1": 37.4,
+   "text": "OSIYO KUBOGI 2011: YARIM FINAL",
+   "pos": 0.72,
+   "size": 56,
+   "color": "#FFD54F",
+   "pop": true
+  },
+  {
+   "t0": 37.5,
+   "t1": 43.6,
+   "text": "AFC YIL FUTBOLCHISI 2011",
+   "pos": 0.72,
+   "size": 58,
+   "color": "#FFD54F",
+   "pop": true
+  },
+  {
+   "t0": 43.7,
+   "t1": 48.0,
+   "text": "128 O'YIN, 25 GOL",
+   "pos": 0.72,
+   "size": 66,
+   "color": "#FFD54F",
+   "pop": true
+  },
+  {
+   "t0": 48.1,
+   "t1": 53.95,
+   "text": "2008 YOKI 2011?",
+   "pos": 0.72,
+   "size": 72,
+   "color": "#FFD54F",
+   "pop": true
+  },
+  {
+   "t0": 54.0,
+   "t1": 56.5,
+   "text": "Izohda yozing",
+   "pos": 0.72,
+   "size": 70,
+   "color": "#FFD54F",
+   "pop": true
+  },
+  {
+   "t0": 54.0,
+   "t1": 56.5,
+   "text": "@Taqqos_Uzb",
+   "pos": 0.79,
+   "size": 52,
+   "color": "#FFFFFF",
+   "pop": false
+  }
+ ],
+ "badge": {
+  "text": "TARIX",
+  "color": "#FFFFFF",
+  "pos": "top-left"
+ },
+ "captions": {
+  "script": "Osiyoning eng yaxshi futbolchisi — ikki marta! Bu o'zbek kim? Server Jeparov: ikki ming sakkiz va ikki ming o'n bir. Birinchidan — boshlanish. Bir ming to'qqiz yuz sakson ikkinchi yil, Chirchiqda tug'ilgan. Futbol yo'li Namangan Navbahoridan boshlandi, keyin Paxtakor. Ikkinchidan — ikki ming sakkizinchi yil. Bunyodkor safida u Osiyo futbol konfederatsiyasining yil futbolchisi deb topildi. Keyin Koreya va Saudiya Arabistoni klublarida o'ynadi. Uchinchidan — ikki ming o'n birinchi yil. Kapitan sifatida terma jamoani Osiyo kubogida ilk bor yarim finalga olib chiqdi. O'sha yili esa Osiyoning eng yaxshi futbolchisi sovrinini ikkinchi marta qo'lga kiritdi! Terma jamoada bir yuz yigirma sakkiz o'yin, yigirma besh gol. Sizningcha, u qaysi yili kuchliroq edi — ikki ming sakkizdami yoki ikki ming o'n birdami? Izohda yozing!",
+  "words": [
+   {
+    "w": "Osiyoning",
+    "t0": 0,
+    "t1": 0.56
+   },
+   {
+    "w": "eng",
+    "t0": 0.64,
+    "t1": 0.88
+   },
+   {
+    "w": "yaxshi",
+    "t0": 0.92,
+    "t1": 1.2
+   },
+   {
+    "w": "futbolchisi",
+    "t0": 1.257,
+    "t1": 2.08
+   },
+   {
+    "w": "ikki",
+    "t0": 2.32,
+    "t1": 2.482
+   },
+   {
+    "w": "marta!",
+    "t0": 2.561,
+    "t1": 3.281
+   },
+   {
+    "w": "Bu",
+    "t0": 3.388,
+    "t1": 3.601
+   },
+   {
+    "w": "o'zbek",
+    "t0": 3.641,
+    "t1": 4.081
+   },
+   {
+    "w": "kim?",
+    "t0": 4.161,
+    "t1": 4.481
+   },
+   {
+    "w": "Server",
+    "t0": 4.641,
+    "t1": 5.601
+   },
+   {
+    "w": "Jeparov:",
+    "t0": 5.721,
+    "t1": 6.322
+   },
+   {
+    "w": "ikki",
+    "t0": 6.481,
+    "t1": 6.921
+   },
+   {
+    "w": "ming",
+    "t0": 6.945,
+    "t1": 7.041
+   },
+   {
+    "w": "sakkiz",
+    "t0": 7.081,
+    "t1": 7.521
+   },
+   {
+    "w": "va",
+    "t0": 7.654,
+    "t1": 7.921
+   },
+   {
+    "w": "ikki",
+    "t0": 7.974,
+    "t1": 8.201
+   },
+   {
+    "w": "ming",
+    "t0": 8.225,
+    "t1": 8.321
+   },
+   {
+    "w": "o'n",
+    "t0": 8.401,
+    "t1": 8.561
+   },
+   {
+    "w": "bir.",
+    "t0": 8.601,
+    "t1": 8.722
+   },
+   {
+    "w": "Birinchidan",
+    "t0": 8.861,
+    "t1": 9.681
+   },
+   {
+    "w": "boshlanish.",
+    "t0": 10.041,
+    "t1": 10.961
+   },
+   {
+    "w": "Bir",
+    "t0": 11.041,
+    "t1": 11.281
+   },
+   {
+    "w": "ming",
+    "t0": 11.313,
+    "t1": 11.441
+   },
+   {
+    "w": "to'qqiz",
+    "t0": 11.494,
+    "t1": 11.841
+   },
+   {
+    "w": "yuz",
+    "t0": 11.881,
+    "t1": 12.041
+   },
+   {
+    "w": "sakson",
+    "t0": 12.071,
+    "t1": 12.321
+   },
+   {
+    "w": "ikkinchi",
+    "t0": 12.374,
+    "t1": 12.801
+   },
+   {
+    "w": "yil,",
+    "t0": 12.841,
+    "t1": 13.121
+   },
+   {
+    "w": "Chirchiqda",
+    "t0": 13.174,
+    "t1": 13.601
+   },
+   {
+    "w": "tug'ilgan.",
+    "t0": 13.641,
+    "t1": 14.241
+   },
+   {
+    "w": "Futbol",
+    "t0": 14.381,
+    "t1": 14.961
+   },
+   {
+    "w": "yo'li",
+    "t0": 15.014,
+    "t1": 15.281
+   },
+   {
+    "w": "Namangan",
+    "t0": 15.381,
+    "t1": 16.001
+   },
+   {
+    "w": "Navbahoridan",
+    "t0": 16.061,
+    "t1": 16.721
+   },
+   {
+    "w": "boshlandi,",
+    "t0": 16.761,
+    "t1": 17.321
+   },
+   {
+    "w": "keyin",
+    "t0": 17.351,
+    "t1": 17.521
+   },
+   {
+    "w": "Paxtakor.",
+    "t0": 17.621,
+    "t1": 18.321
+   },
+   {
+    "w": "Ikkinchidan",
+    "t0": 18.508,
+    "t1": 19.361
+   },
+   {
+    "w": "ikki",
+    "t0": 19.574,
+    "t1": 19.761
+   },
+   {
+    "w": "ming",
+    "t0": 19.793,
+    "t1": 19.921
+   },
+   {
+    "w": "sakkizinchi",
+    "t0": 20.001,
+    "t1": 20.561
+   },
+   {
+    "w": "yil.",
+    "t0": 20.601,
+    "t1": 20.881
+   },
+   {
+    "w": "Bunyodkor",
+    "t0": 21.001,
+    "t1": 21.681
+   },
+   {
+    "w": "safida",
+    "t0": 21.741,
+    "t1": 22.161
+   },
+   {
+    "w": "u",
+    "t0": 22.281,
+    "t1": 22.401
+   },
+   {
+    "w": "Osiyo",
+    "t0": 22.481,
+    "t1": 22.801
+   },
+   {
+    "w": "futbol",
+    "t0": 22.858,
+    "t1": 23.201
+   },
+   {
+    "w": "konfederatsiyasining",
+    "t0": 23.281,
+    "t1": 24.321
+   },
+   {
+    "w": "yil",
+    "t0": 24.441,
+    "t1": 24.721
+   },
+   {
+    "w": "futbolchisi",
+    "t0": 24.79,
+    "t1": 25.361
+   },
+   {
+    "w": "deb",
+    "t0": 25.421,
+    "t1": 25.601
+   },
+   {
+    "w": "topildi.",
+    "t0": 25.641,
+    "t1": 26.321
+   },
+   {
+    "w": "Keyin",
+    "t0": 26.401,
+    "t1": 26.721
+   },
+   {
+    "w": "Koreya",
+    "t0": 26.801,
+    "t1": 27.281
+   },
+   {
+    "w": "va",
+    "t0": 27.334,
+    "t1": 27.441
+   },
+   {
+    "w": "Saudiya",
+    "t0": 27.521,
+    "t1": 28.001
+   },
+   {
+    "w": "Arabistoni",
+    "t0": 28.049,
+    "t1": 28.641
+   },
+   {
+    "w": "klublarida",
+    "t0": 28.689,
+    "t1": 29.201
+   },
+   {
+    "w": "o'ynadi.",
+    "t0": 29.241,
+    "t1": 29.881
+   },
+   {
+    "w": "Uchinchidan",
+    "t0": 29.981,
+    "t1": 30.561
+   },
+   {
+    "w": "ikki",
+    "t0": 30.748,
+    "t1": 30.881
+   },
+   {
+    "w": "ming",
+    "t0": 30.913,
+    "t1": 31.041
+   },
+   {
+    "w": "o'n",
+    "t0": 31.121,
+    "t1": 31.281
+   },
+   {
+    "w": "birinchi",
+    "t0": 31.321,
+    "t1": 31.681
+   },
+   {
+    "w": "yil.",
+    "t0": 31.721,
+    "t1": 32.241
+   },
+   {
+    "w": "Kapitan",
+    "t0": 32.321,
+    "t1": 32.801
+   },
+   {
+    "w": "sifatida",
+    "t0": 32.841,
+    "t1": 33.281
+   },
+   {
+    "w": "terma",
+    "t0": 33.341,
+    "t1": 33.601
+   },
+   {
+    "w": "jamoani",
+    "t0": 33.661,
+    "t1": 34.161
+   },
+   {
+    "w": "Osiyo",
+    "t0": 34.281,
+    "t1": 34.641
+   },
+   {
+    "w": "kubogida",
+    "t0": 34.681,
+    "t1": 35.201
+   },
+   {
+    "w": "ilk",
+    "t0": 35.261,
+    "t1": 35.441
+   },
+   {
+    "w": "bor",
+    "t0": 35.521,
+    "t1": 35.761
+   },
+   {
+    "w": "yarim",
+    "t0": 35.841,
+    "t1": 36.161
+   },
+   {
+    "w": "finalga",
+    "t0": 36.228,
+    "t1": 36.641
+   },
+   {
+    "w": "olib",
+    "t0": 36.681,
+    "t1": 36.881
+   },
+   {
+    "w": "chiqdi.",
+    "t0": 36.908,
+    "t1": 37.281
+   },
+   {
+    "w": "O'sha",
+    "t0": 37.561,
+    "t1": 38.001
+   },
+   {
+    "w": "yili",
+    "t0": 38.041,
+    "t1": 38.241
+   },
+   {
+    "w": "esa",
+    "t0": 38.321,
+    "t1": 38.561
+   },
+   {
+    "w": "Osiyoning",
+    "t0": 38.721,
+    "t1": 39.281
+   },
+   {
+    "w": "eng",
+    "t0": 39.361,
+    "t1": 39.601
+   },
+   {
+    "w": "yaxshi",
+    "t0": 39.681,
+    "t1": 40.161
+   },
+   {
+    "w": "futbolchisi",
+    "t0": 40.195,
+    "t1": 40.561
+   },
+   {
+    "w": "sovrinini",
+    "t0": 40.641,
+    "t1": 41.361
+   },
+   {
+    "w": "ikkinchi",
+    "t0": 41.548,
+    "t1": 42.161
+   },
+   {
+    "w": "marta",
+    "t0": 42.201,
+    "t1": 42.561
+   },
+   {
+    "w": "qo'lga",
+    "t0": 42.601,
+    "t1": 42.801
+   },
+   {
+    "w": "kiritdi!",
+    "t0": 42.841,
+    "t1": 43.601
+   },
+   {
+    "w": "Terma",
+    "t0": 43.681,
+    "t1": 44.081
+   },
+   {
+    "w": "jamoada",
+    "t0": 44.141,
+    "t1": 44.641
+   },
+   {
+    "w": "bir",
+    "t0": 44.721,
+    "t1": 44.961
+   },
+   {
+    "w": "yuz",
+    "t0": 45.041,
+    "t1": 45.201
+   },
+   {
+    "w": "yigirma",
+    "t0": 45.281,
+    "t1": 45.521
+   },
+   {
+    "w": "sakkiz",
+    "t0": 45.601,
+    "t1": 45.921
+   },
+   {
+    "w": "o'yin,",
+    "t0": 46.041,
+    "t1": 46.641
+   },
+   {
+    "w": "yigirma",
+    "t0": 46.761,
+    "t1": 47.121
+   },
+   {
+    "w": "besh",
+    "t0": 47.201,
+    "t1": 47.361
+   },
+   {
+    "w": "gol.",
+    "t0": 47.481,
+    "t1": 47.921
+   },
+   {
+    "w": "Sizningcha,",
+    "t0": 48.081,
+    "t1": 48.882
+   },
+   {
+    "w": "u",
+    "t0": 49.001,
+    "t1": 49.121
+   },
+   {
+    "w": "qaysi",
+    "t0": 49.241,
+    "t1": 49.601
+   },
+   {
+    "w": "yili",
+    "t0": 49.641,
+    "t1": 49.841
+   },
+   {
+    "w": "kuchliroq",
+    "t0": 49.881,
+    "t1": 50.401
+   },
+   {
+    "w": "edi",
+    "t0": 50.561,
+    "t1": 51.041
+   },
+   {
+    "w": "ikki",
+    "t0": 51.148,
+    "t1": 51.281
+   },
+   {
+    "w": "ming",
+    "t0": 51.313,
+    "t1": 51.441
+   },
+   {
+    "w": "sakkizdami",
+    "t0": 51.521,
+    "t1": 52.081
+   },
+   {
+    "w": "yoki",
+    "t0": 52.121,
+    "t1": 52.561
+   },
+   {
+    "w": "ikki",
+    "t0": 52.614,
+    "t1": 52.801
+   },
+   {
+    "w": "ming",
+    "t0": 52.833,
+    "t1": 52.961
+   },
+   {
+    "w": "o'n",
+    "t0": 53.041,
+    "t1": 53.201
+   },
+   {
+    "w": "birdami?",
+    "t0": 53.249,
+    "t1": 53.961
+   },
+   {
+    "w": "Izohda",
+    "t0": 54.054,
+    "t1": 54.481
+   },
+   {
+    "w": "yozing!",
+    "t0": 54.521,
+    "t1": 54.961
+   }
+  ],
+  "lang": "uz",
+  "style": "karaoke",
+  "pos": 0.6
+ }
+}
