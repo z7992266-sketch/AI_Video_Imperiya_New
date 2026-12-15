@@ -1,1 +1,2 @@
 foy1215_a2.mp3 https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/ZpkJmpRHmF7yNzhB5frx/rkGlSO1mjncdBz8geEBm/content.mp3?Expires=1797314400&KeyName=assets-cdn-key-1&Signature=1c24a39E-2e5_ctTFAMZoVsmmJw=
+ss_demo_ru_vo_20261215.mp3 https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/g8I59jiIjdvlXq7Y3yUx/FQskIm1SQkyJMLNVWV3b/content.mp3?Expires=1797343200&KeyName=assets-cdn-key-1&Signature=RcstTzh8gaQ7ye725yvZGIX1zp8=
