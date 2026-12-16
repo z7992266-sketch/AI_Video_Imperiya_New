@@ -1,0 +1,488 @@
+{
+ "chan1": {
+  "title": "Eurotunnel Class 9705 - Sortie Tunnel sous la Manche à Coquelles.jpg",
+  "artist": "Florian Fèvre",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eurotunnel_Class_9705_-_Sortie_Tunnel_sous_la_Manche_%C3%A0_Coquelles.jpg"
+ },
+ "chan2": {
+  "title": "TGV TMST 3011-2 - Sortie Tunnel sous la Manche à Coquelles.jpg",
+  "artist": "Billy69150 (voir les conditions d'utilisation / see licensing below)",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_%C3%A0_Coquelles.jpg"
+ },
+ "chan3": {
+  "title": "Overlooking Channel tunnel entrance - panoramio.jpg",
+  "artist": "Mutzy",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Overlooking_Channel_tunnel_entrance_-_panoramio.jpg"
+ },
+ "chan4": {
+  "title": "Channel Tunnel car train.jpg",
+  "artist": "Prolete",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Channel_Tunnel_car_train.jpg"
+ },
+ "chan5": {
+  "title": "Tunnel typical X section resize1 cropped.jpg",
+  "artist": "The original uploader was Tambo at Hungarian Wikipedia.",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tunnel_typical_X_section_resize1_cropped.jpg"
+ },
+ "chan6": {
+  "title": "Channel Tunnel Exhibition Centre, Folkestone 1992, a Tunnel Boring Machine - geograph.org.uk - 5416285.jpg",
+  "artist": "Ben Brooksbank",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Channel_Tunnel_Exhibition_Centre,_Folkestone_1992,_a_Tunnel_Boring_Machine_-_geograph.org.uk_-_5416285.jpg"
+ },
+ "dam1": {
+  "title": "Three Gorges Dam, China.jpg",
+  "artist": "This image was taken by the NASA Expedition 19 crew.",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam,_China.jpg"
+ },
+ "dam2": {
+  "title": "Three gorges dam from space.jpg",
+  "artist": "National Aeronautic &amp; Space Administration",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_gorges_dam_from_space.jpg"
+ },
+ "dam3": {
+  "title": "Yangtze Dams Spill Water.jpg",
+  "artist": "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey. Story by Kathryn Hansen.",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Yangtze_Dams_Spill_Water.jpg"
+ },
+ "dam4": {
+  "title": "Three Gorges Dam Ship Locks.jpg",
+  "artist": "Photnart",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam_Ship_Locks.jpg"
+ },
+ "dam5": {
+  "title": "Three Gorges locks 2016 4.jpg",
+  "artist": "Fredlyfish4",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_Gorges_locks_2016_4.jpg"
+ },
+ "dam6": {
+  "title": "ThreeGorgesDam-Landsat7.jpg",
+  "artist": "The original uploader was Sagredo at English Wikipedia.",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-Landsat7.jpg"
+ },
+ "dam7": {
+  "title": "3GorgesComposite.1688.jpg",
+  "artist": "NASA",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:3GorgesComposite.1688.jpg"
+ },
+ "dany1": {
+  "title": "201603 Danyang-Kunshan grand bridge (wuxi).JPG",
+  "artist": "MNXANL",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:201603_Danyang-Kunshan_grand_bridge_(wuxi).JPG"
+ },
+ "dany2": {
+  "title": "201603 Danyang-Kunshan grand bridge (wuxi) (cropped).JPG",
+  "artist": "MNXANL",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:201603_Danyang-Kunshan_grand_bridge_(wuxi)_(cropped).JPG"
+ },
+ "earth1": {
+  "title": "Blue Marble transparent.png",
+  "artist": "NASA",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Marble_transparent.png"
+ },
+ "earth2": {
+  "title": "Blue Marble Eastern Hemisphere.jpg",
+  "artist": "NASA images by Reto Stöckli, based on data from NASA and NOAA",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Marble_Eastern_Hemisphere.jpg"
+ },
+ "earth3": {
+  "title": "The Blue Marble (remastered).jpg",
+  "artist": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble_(remastered).jpg"
+ },
+ "far1": {
+  "title": "02 Вечер на БФК.jpg",
+  "artist": "Aqsaqal-from-Andijan",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:02_%D0%92%D0%B5%D1%87%D0%B5%D1%80_%D0%BD%D0%B0_%D0%91%D0%A4%D0%9A.jpg"
+ },
+ "far2": {
+  "title": "Fergana canal.jpg",
+  "artist": "Salgadoxx8",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fergana_canal.jpg"
+ },
+ "far3": {
+  "title": "Great Fergana Canal (Rishtan).jpg",
+  "artist": "Bekipediya",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Fergana_Canal_(Rishtan).jpg"
+ },
+ "far4": {
+  "title": "Great Fergana Canal near Andijan.jpg",
+  "artist": "Carpodacus",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Fergana_Canal_near_Andijan.jpg"
+ },
+ "far5": {
+  "title": "1950 CPA 1489.jpg",
+  "artist": "Post of the USSR",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:1950_CPA_1489.jpg"
+ },
+ "far6": {
+  "title": "НКВД Большой Ферганский канал.jpg",
+  "artist": "Unknown authorUnknown author",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%9A%D0%92%D0%94_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%A4%D0%B5%D1%80%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB.jpg"
+ },
+ "far7": {
+  "title": "НКВД Большой Ферганский канал 1.jpg",
+  "artist": "Unknown authorUnknown author",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%9A%D0%92%D0%94_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%A4%D0%B5%D1%80%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB_1.jpg"
+ },
+ "far8": {
+  "title": "Great Fergana Canal.jpg",
+  "artist": "Carpodacus",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Fergana_Canal.jpg"
+ },
+ "giza1": {
+  "title": "Giza Great Pyramid of Khufu (9793885004).jpg",
+  "artist": "Gary Todd from Xinzheng, China",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Giza_Great_Pyramid_of_Khufu_(9793885004).jpg"
+ },
+ "giza2": {
+  "title": "Great Pyramid of Giza - Pyramid of Khufu.jpg",
+  "artist": "Douwe C. van der Zee",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg"
+ },
+ "giza3": {
+  "title": "Pyramid of Cheops - side.jpg",
+  "artist": "kallerna",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Cheops_-_side.jpg"
+ },
+ "giza4": {
+  "title": "The Great Pyramid of Giza (Pyramid of Cheops or Khufu) (14797814994).jpg",
+  "artist": "Jorge Láscar from Melbourne, Australia",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_(Pyramid_of_Cheops_or_Khufu)_(14797814994).jpg"
+ },
+ "giza5": {
+  "title": "Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (40936215363).jpg",
+  "artist": "Warren LeMay from Chicago, IL, United States",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(40936215363).jpg"
+ },
+ "giza6": {
+  "title": "Giza Great Pyramid of Khufu (9793898043).jpg",
+  "artist": "Gary Todd from Xinzheng, China",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Giza_Great_Pyramid_of_Khufu_(9793898043).jpg"
+ },
+ "iss1": {
+  "title": "The station pictured from the SpaceX Crew Dragon 5 (cropped).jpg",
+  "artist": "NASA",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5_(cropped).jpg"
+ },
+ "iss2": {
+  "title": "STS-135 final flyaround of ISS 1.jpg",
+  "artist": "NASA",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:STS-135_final_flyaround_of_ISS_1.jpg"
+ },
+ "iss3": {
+  "title": "Tracy Caldwell Dyson in Cupola ISS.jpg",
+  "artist": "NASA/Tracy Caldwell Dyson",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Tracy_Caldwell_Dyson_in_Cupola_ISS.jpg"
+ },
+ "iss4": {
+  "title": "STS-116 spacewalk 1.jpg",
+  "artist": "NASA",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:STS-116_spacewalk_1.jpg"
+ },
+ "iss5": {
+  "title": "ISS after STS-119 in March 2009 1.jpg",
+  "artist": "NASA",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:ISS_after_STS-119_in_March_2009_1.jpg"
+ },
+ "iss6": {
+  "title": "STS-133 Astronaut Steve Bowen Conducts Spacewalk.jpg",
+  "artist": "NASA or National Aeronautics and Space Administration",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:STS-133_Astronaut_Steve_Bowen_Conducts_Spacewalk.jpg"
+ },
+ "iss7": {
+  "title": "ISS-42 Interior view from the International Space Station's Cupola module.jpg",
+  "artist": "NASA",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:ISS-42_Interior_view_from_the_International_Space_Station%27s_Cupola_module.jpg"
+ },
+ "iss8": {
+  "title": "ISS STS-130 EVA3 Robert Behnken and Nicholas Patrick 2.jpg",
+  "artist": "NASA",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:ISS_STS-130_EVA3_Robert_Behnken_and_Nicholas_Patrick_2.jpg"
+ },
+ "wall1": {
+  "title": "The Mutianyu section of the Great Wall of China.jpg",
+  "artist": "Lloyd Tudor",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Mutianyu_section_of_the_Great_Wall_of_China.jpg"
+ },
+ "wall2": {
+  "title": "The Great Wall of China at Jinshanling-edit.jpg",
+  "artist": "Severin.stalder",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+ },
+ "wall3": {
+  "title": "20090529 Great Wall 8185.jpg",
+  "artist": "Jakub Hałun",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:20090529_Great_Wall_8185.jpg"
+ },
+ "wall4": {
+  "title": "67052-The-Great-Wall, Mutianyu.jpg",
+  "artist": "xiquinhosilva",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:67052-The-Great-Wall,_Mutianyu.jpg"
+ },
+ "wall5": {
+  "title": "GreatWall6.jpg",
+  "artist": "Craig Nagy (Frayed), Vancouver, Canada",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:GreatWall6.jpg"
+ },
+ "wall6": {
+  "title": "20090529 Great Wall Jinshanling 0903 8233.jpg",
+  "artist": "Jakub Hałun",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:20090529_Great_Wall_Jinshanling_0903_8233.jpg"
+ },
+ "qam1": {
+  "title": "Kamchik Pass01.jpg",
+  "artist": "Mirzoulugʻbek",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kamchik_Pass01.jpg"
+ },
+ "qam2": {
+  "title": "Kamchik Pass41.jpg",
+  "artist": "Mirzoulugʻbek",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kamchik_Pass41.jpg"
+ },
+ "qam3": {
+  "title": "Kamchik Pass 06.jpg",
+  "artist": "Mirzoulugʻbek",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kamchik_Pass_06.jpg"
+ },
+ "qam4": {
+  "title": "Kamchik Pass 221.jpg",
+  "artist": "Mirzoulugʻbek",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kamchik_Pass_221.jpg"
+ },
+ "qam5": {
+  "title": "Kamchik Pass Uzbekistan 201405.jpg",
+  "artist": "THORSTEN",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kamchik_Pass_Uzbekistan_201405.jpg"
+ },
+ "qam6": {
+  "title": "Kamchik Pass mountain pass.jpg",
+  "artist": "t_y_l",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kamchik_Pass_mountain_pass.jpg"
+ },
+ "dany3": {
+  "title": "CR400AF-2007 at Guangnan (20181107092901).jpg",
+  "artist": "N509FZ",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CR400AF-2007_at_Guangnan_(20181107092901).jpg"
+ },
+ "dany4": {
+  "title": "CR400AF at Zhengzhou East .jpg",
+  "artist": "Windmemories",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CR400AF_at_Zhengzhou_East_.jpg"
+ },
+ "pan9": {
+  "title": "Richard Halliburton.jpg",
+  "artist": "Unknown authorUnknown author",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Richard_Halliburton.jpg"
+ },
+ "burj1": {
+  "title": "Burj Khalifa Dubai, UAE at Sunset 001 by Eric Chamchoum.jpg",
+  "artist": "ECWiki1",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_Dubai,_UAE_at_Sunset_001_by_Eric_Chamchoum.jpg"
+ },
+ "burj2": {
+  "title": "Long exposure photo of Burj Khalifa in Dubai at night by Robert Bock, 2016 (Unsplash).jpg",
+  "artist": "Robert Bock robertbock",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Long_exposure_photo_of_Burj_Khalifa_in_Dubai_at_night_by_Robert_Bock,_2016_(Unsplash).jpg"
+ },
+ "burj3": {
+  "title": "The Dubai Fountain & Burj Khalifa Pixabay.jpg",
+  "artist": "Christian Raggini",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Dubai_Fountain_%26_Burj_Khalifa_Pixabay.jpg"
+ },
+ "burj4": {
+  "title": "Fog on Burj Khalifah.Dubai. - panoramio.jpg",
+  "artist": "Snapshotdxb",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fog_on_Burj_Khalifah.Dubai._-_panoramio.jpg"
+ },
+ "burj5": {
+  "title": "Burj Dubai as of Dec 2005 (91870260).jpg",
+  "artist": "Gavin from Dublin, Ireland",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Burj_Dubai_as_of_Dec_2005_(91870260).jpg"
+ },
+ "burj6": {
+  "title": "99 stories of Burj Dubai (372206311).jpg",
+  "artist": "Lars Plougmann from United States",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:99_stories_of_Burj_Dubai_(372206311).jpg"
+ },
+ "burj7": {
+  "title": "Burj-dubai (428447945).jpg",
+  "artist": "Ryan Lackey from Palo Alto, CA, US",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Burj-dubai_(428447945).jpg"
+ },
+ "burj8": {
+  "title": "Aerial photographs of Dubai (taken from Burj Khalifa ) 01.jpg",
+  "artist": "Paasikivi",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Dubai_(taken_from_Burj_Khalifa_)_01.jpg"
+ },
+ "dam8": {
+  "title": "Three Gorges Dam 2015-07-25.jpg",
+  "artist": "Thomas Bächinger",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam_2015-07-25.jpg"
+ },
+ "dam9": {
+  "title": "Three Gorges Dam 2014.jpg",
+  "artist": "Ekrem Canli",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam_2014.jpg"
+ },
+ "dam10": {
+  "title": "Panorama barage Sanxia.jpg",
+  "artist": "Popolon",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panorama_barage_Sanxia.jpg"
+ },
+ "dam11": {
+  "title": "Three Gorges Dam 09(2).jpg",
+  "artist": "Tomasz Dunn from Lodnon/Durham, UK",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam_09(2).jpg"
+ },
+ "dam12": {
+  "title": "Three Gorges Dam in 2021 01.jpg",
+  "artist": "Fxqf",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam_in_2021_01.jpg"
+ },
+ "dam13": {
+  "title": "DreiSchluchtenStaumauer01.jpg",
+  "artist": "ProfessorX",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DreiSchluchtenStaumauer01.jpg"
+ },
+ "dam14": {
+  "title": "Dreischluchtendamm hauptwall 2002.jpg",
+  "artist": "",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dreischluchtendamm_hauptwall_2002.jpg"
+ },
+ "dam15": {
+  "title": "Sandouping-Three-Gorges-Dam-4902.jpg",
+  "artist": "User:Vmenkov",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sandouping-Three-Gorges-Dam-4902.jpg"
+ },
+ "dam16": {
+  "title": "Three Gorges Dam (2872397048).jpg",
+  "artist": "allen watkin from London, UK",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam_(2872397048).jpg"
+ },
+ "pan1": {
+  "title": "Agua Clara Locks 09 2019 0698.jpg",
+  "artist": "Mariordo (Mario Roberto Durán Ortiz)",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Agua_Clara_Locks_09_2019_0698.jpg"
+ },
+ "pan2": {
+  "title": "Agua Clara Locks 09 2019 0822.jpg",
+  "artist": "Mariordo (Mario Roberto Durán Ortiz)",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Agua_Clara_Locks_09_2019_0822.jpg"
+ },
+ "pan3": {
+  "title": "08-130 Esclusas de Miraflores - Barco cruzando el canal.jpg",
+  "artist": "Andre Pantin",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:08-130_Esclusas_de_Miraflores_-_Barco_cruzando_el_canal.jpg"
+ },
+ "pan4": {
+  "title": "Cosco Fortune Panama Canal containers.jpg",
+  "artist": "MarkScottAustinTX",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cosco_Fortune_Panama_Canal_containers.jpg"
+ },
+ "pan5": {
+  "title": "Culebra Cut - Panama Canal LCCN2014696304.jpg",
+  "artist": "Bain News Service, publisher",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Culebra_Cut_-_Panama_Canal_LCCN2014696304.jpg"
+ },
+ "pan6": {
+  "title": "227a-Steam Shovel Loading Flat cars.jpg",
+  "artist": "Farnham Bishop",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:227a-Steam_Shovel_Loading_Flat_cars.jpg"
+ },
+ "pan7": {
+  "title": "Concrete construction at Gatun Lock site, Panama Canal LCCN96522034.jpg",
+  "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Concrete_construction_at_Gatun_Lock_site,_Panama_Canal_LCCN96522034.jpg"
+ },
+ "pan8": {
+  "title": "Autum E (ship, 2008) 001.jpg",
+  "artist": "Patrick Denker from Athens, GA",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Autum_E_(ship,_2008)_001.jpg"
+ },
+ "pan10": {
+  "title": "Cruise ship locking westbound thru Panama Canal 2016.jpg",
+  "artist": "Paul Harrison",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cruise_ship_locking_westbound_thru_Panama_Canal_2016.jpg"
+ }
+}

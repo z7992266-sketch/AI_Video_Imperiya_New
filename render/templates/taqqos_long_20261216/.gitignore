@@ -1,0 +1,10 @@
+img/
+prev/
+part_*
+*.wav
+*.mp4
+__pycache__/
+ffmpeg2pass*
+*.m4a
+r?.log
+fin.log
