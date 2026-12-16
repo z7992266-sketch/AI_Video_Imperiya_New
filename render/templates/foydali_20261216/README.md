@@ -1,0 +1,1 @@
+Foydali Shorts 16.12.2026 (A: muzlagan oynaga issiq suv; B: 50 mln kredit). Tartib: a.mp3,b.mp3 -> prep.py -> mix.py -> node render.js <a|b> full -> ffmpeg mux -> newyear_overlay.sh. Shrift: render/fonts/InterDisplay-Black.otf. Yangi yordamchilar: fcar (muz, yoriq, dvornik), kettle, pour, bottle, stack, cal, snow. sheet.py = kadrlar jadvali.
