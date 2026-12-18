@@ -1,2 +1,6 @@
-foy1217_a.mp3 https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/XBbuAXbVqnTRUH6UfJFq/xZ8H8zNNI3O7FcrQ1aza/content.mp3?Expires=1797487200&KeyName=assets-cdn-key-1&Signature=KrJdJtj3Gquv00rPqJAuC_k3PFc=
-foy1217_b.mp3 https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/TBJutqLF2zZV3NKIIDlR/55QIf5daqtthx0JFWLzV/content.mp3?Expires=1797487200&KeyName=assets-cdn-key-1&Signature=k_60G8IkH9WYd0mUTdfxckhzcRQ=
+halqa1218_ara-bukhari.json https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-bukhari.min.json
+halqa1218_eng-bukhari.json https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/eng-bukhari.min.json
+halqa1218_ara-tirmidhi.json https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-tirmidhi.min.json
+halqa1218_eng-tirmidhi.json https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/eng-tirmidhi.min.json
+halqa1218_Amiri-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/amiri/Amiri-Regular.ttf
+halqa1218_Amiri-Bold.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/amiri/Amiri-Bold.ttf
