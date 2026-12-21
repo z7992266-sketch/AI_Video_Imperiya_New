@@ -1,0 +1,594 @@
+{
+ "template": "migrantnews",
+ "rev": 1,
+ "voice": {
+  "src": "https://elevenlabsusercontent.com/database/workspace/7cc47f07542244198929ee3028fc0974/content_generation/0ndwfMLTe4RrslPcNRYf/tW1svZfqopTraRgDJzjS/content.mp3?Expires=1798059600&KeyName=assets-cdn-key-1&Signature=3N17h0JiqZlcWRZnY6GCaweyR04=",
+  "tempo": 1.12
+ },
+ "header": "MIGRANTLAR | SO'NGGI YANGILIKLAR",
+ "date": "22.12.2026",
+ "handle": "@b2bsas_premium",
+ "tail": 0.5,
+ "cover_t": 5.8,
+ "words": [
+  {
+   "text": "Bir",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "text": "yilda",
+   "start": 0.12,
+   "end": 0.4
+  },
+  {
+   "text": "Rossiyada",
+   "start": 0.448,
+   "end": 1.04
+  },
+  {
+   "text": "uch",
+   "start": 1.12,
+   "end": 1.36
+  },
+  {
+   "text": "yuz",
+   "start": 1.4,
+   "end": 1.6
+  },
+  {
+   "text": "yigirma",
+   "start": 1.64,
+   "end": 2
+  },
+  {
+   "text": "bir",
+   "start": 2.02,
+   "end": 2.08
+  },
+  {
+   "text": "ming",
+   "start": 2.16,
+   "end": 2.48
+  },
+  {
+   "text": "o'zbek",
+   "start": 2.52,
+   "end": 2.88
+  },
+  {
+   "text": "kamaydi...",
+   "start": 2.94,
+   "end": 3.76
+  },
+  {
+   "text": "lekin",
+   "start": 3.813,
+   "end": 4.16
+  },
+  {
+   "text": "uyga",
+   "start": 4.293,
+   "end": 4.64
+  },
+  {
+   "text": "pul",
+   "start": 4.7,
+   "end": 4.88
+  },
+  {
+   "text": "ko'proq",
+   "start": 4.933,
+   "end": 5.28
+  },
+  {
+   "text": "kelyapti.",
+   "start": 5.32,
+   "end": 6.16
+  },
+  {
+   "text": "Qanday",
+   "start": 6.2,
+   "end": 6.48
+  },
+  {
+   "text": "qilib?",
+   "start": 6.52,
+   "end": 7.2
+  },
+  {
+   "text": "Hozir",
+   "start": 7.24,
+   "end": 7.52
+  },
+  {
+   "text": "Rossiyada",
+   "start": 7.584,
+   "end": 8.08
+  },
+  {
+   "text": "yetti",
+   "start": 8.18,
+   "end": 8.64
+  },
+  {
+   "text": "yuz",
+   "start": 8.68,
+   "end": 8.8
+  },
+  {
+   "text": "o'n",
+   "start": 8.88,
+   "end": 9.04
+  },
+  {
+   "text": "besh",
+   "start": 9.12,
+   "end": 9.28
+  },
+  {
+   "text": "ming",
+   "start": 9.344,
+   "end": 9.6
+  },
+  {
+   "text": "o'zbekistonlik",
+   "start": 9.64,
+   "end": 10.4
+  },
+  {
+   "text": "ishlayapti",
+   "start": 10.427,
+   "end": 10.96
+  },
+  {
+   "text": "—",
+   "start": 11.16,
+   "end": 11.36
+  },
+  {
+   "text": "bir",
+   "start": 11.38,
+   "end": 11.44
+  },
+  {
+   "text": "yilda",
+   "start": 11.52,
+   "end": 11.84
+  },
+  {
+   "text": "o'ttiz",
+   "start": 11.96,
+   "end": 12.32
+  },
+  {
+   "text": "bir",
+   "start": 12.36,
+   "end": 12.48
+  },
+  {
+   "text": "foiz",
+   "start": 12.56,
+   "end": 12.88
+  },
+  {
+   "text": "kam.",
+   "start": 12.96,
+   "end": 13.44
+  },
+  {
+   "text": "Pul",
+   "start": 13.48,
+   "end": 13.6
+  },
+  {
+   "text": "o'tkazmalari",
+   "start": 13.68,
+   "end": 14.4
+  },
+  {
+   "text": "esa",
+   "start": 14.54,
+   "end": 14.96
+  },
+  {
+   "text": "sakkiz",
+   "start": 15.04,
+   "end": 15.44
+  },
+  {
+   "text": "butun",
+   "start": 15.5,
+   "end": 15.76
+  },
+  {
+   "text": "sakkiz",
+   "start": 15.84,
+   "end": 16.24
+  },
+  {
+   "text": "foizga",
+   "start": 16.293,
+   "end": 16.72
+  },
+  {
+   "text": "oshdi.",
+   "start": 16.76,
+   "end": 17.36
+  },
+  {
+   "text": "O'n",
+   "start": 17.4,
+   "end": 17.56
+  },
+  {
+   "text": "yettinchi",
+   "start": 17.59,
+   "end": 17.92
+  },
+  {
+   "text": "dekabrdan",
+   "start": 17.98,
+   "end": 18.64
+  },
+  {
+   "text": "patent",
+   "start": 18.72,
+   "end": 19.2
+  },
+  {
+   "text": "berish",
+   "start": 19.24,
+   "end": 19.52
+  },
+  {
+   "text": "tartibi",
+   "start": 19.568,
+   "end": 19.92
+  },
+  {
+   "text": "o'zgardi.",
+   "start": 19.96,
+   "end": 20.8
+  },
+  {
+   "text": "Avansni",
+   "start": 20.853,
+   "end": 21.36
+  },
+  {
+   "text": "vaqtida",
+   "start": 21.387,
+   "end": 21.68
+  },
+  {
+   "text": "to'lang",
+   "start": 21.733,
+   "end": 22.08
+  },
+  {
+   "text": "—",
+   "start": 22.2,
+   "end": 22.32
+  },
+  {
+   "text": "kechiksa,",
+   "start": 22.373,
+   "end": 22.88
+  },
+  {
+   "text": "patent",
+   "start": 22.971,
+   "end": 23.52
+  },
+  {
+   "text": "kuchini",
+   "start": 23.56,
+   "end": 23.84
+  },
+  {
+   "text": "yo'qotadi.",
+   "start": 23.867,
+   "end": 24.64
+  },
+  {
+   "text": "Birinchi",
+   "start": 24.68,
+   "end": 24.96
+  },
+  {
+   "text": "dekabrdan",
+   "start": 25.02,
+   "end": 25.68
+  },
+  {
+   "text": "raqamli",
+   "start": 25.76,
+   "end": 26.24
+  },
+  {
+   "text": "profil",
+   "start": 26.32,
+   "end": 26.8
+  },
+  {
+   "text": "ishlayapti:",
+   "start": 26.827,
+   "end": 27.68
+  },
+  {
+   "text": "o'n",
+   "start": 27.72,
+   "end": 27.84
+  },
+  {
+   "text": "besh",
+   "start": 27.92,
+   "end": 28.08
+  },
+  {
+   "text": "ta",
+   "start": 28.133,
+   "end": 28.24
+  },
+  {
+   "text": "idora",
+   "start": 28.32,
+   "end": 28.72
+  },
+  {
+   "text": "ma'lumoti",
+   "start": 28.747,
+   "end": 29.28
+  },
+  {
+   "text": "bitta",
+   "start": 29.32,
+   "end": 29.6
+  },
+  {
+   "text": "joyda.",
+   "start": 29.66,
+   "end": 30.001
+  },
+  {
+   "text": "Har",
+   "start": 30.12,
+   "end": 30.48
+  },
+  {
+   "text": "bir",
+   "start": 30.52,
+   "end": 30.64
+  },
+  {
+   "text": "jarima",
+   "start": 30.7,
+   "end": 31.12
+  },
+  {
+   "text": "ko'rinadi.",
+   "start": 31.173,
+   "end": 31.92
+  },
+  {
+   "text": "Moskvada",
+   "start": 31.98,
+   "end": 32.4
+  },
+  {
+   "text": "ko'chada",
+   "start": 32.453,
+   "end": 32.8
+  },
+  {
+   "text": "qolgan",
+   "start": 32.84,
+   "end": 33.2
+  },
+  {
+   "text": "bir",
+   "start": 33.28,
+   "end": 33.52
+  },
+  {
+   "text": "yuz",
+   "start": 33.56,
+   "end": 33.68
+  },
+  {
+   "text": "ellik",
+   "start": 33.78,
+   "end": 34.16
+  },
+  {
+   "text": "o'zbek",
+   "start": 34.24,
+   "end": 34.72
+  },
+  {
+   "text": "o'n",
+   "start": 34.88,
+   "end": 35.16
+  },
+  {
+   "text": "yettinchi",
+   "start": 35.19,
+   "end": 35.52
+  },
+  {
+   "text": "dekabr",
+   "start": 35.58,
+   "end": 36
+  },
+  {
+   "text": "kuni",
+   "start": 36.04,
+   "end": 36.24
+  },
+  {
+   "text": "xostelga",
+   "start": 36.32,
+   "end": 36.8
+  },
+  {
+   "text": "joylashtirildi",
+   "start": 36.86,
+   "end": 37.6
+  },
+  {
+   "text": "—",
+   "start": 37.72,
+   "end": 37.84
+  },
+  {
+   "text": "Migratsiya",
+   "start": 37.92,
+   "end": 38.4
+  },
+  {
+   "text": "agentligi",
+   "start": 38.467,
+   "end": 39.04
+  },
+  {
+   "text": "aralashdi.",
+   "start": 39.067,
+   "end": 39.76
+  },
+  {
+   "text": "Rossiyada",
+   "start": 39.824,
+   "end": 40.32
+  },
+  {
+   "text": "yaqiningiz",
+   "start": 40.373,
+   "end": 40.88
+  },
+  {
+   "text": "bormi?",
+   "start": 40.92,
+   "end": 41.6
+  },
+  {
+   "text": "Shu",
+   "start": 41.653,
+   "end": 41.84
+  },
+  {
+   "text": "videoni",
+   "start": 41.904,
+   "end": 42.32
+  },
+  {
+   "text": "unga",
+   "start": 42.4,
+   "end": 42.64
+  },
+  {
+   "text": "yuboring!",
+   "start": 42.68,
+   "end": 43.44
+  }
+ ],
+ "cards": [
+  {
+   "from_word": 0,
+   "kind": "hook",
+   "money_word": 10,
+   "q_word": 15,
+   "source": "Manba: kun.uz, anhor.uz (1-noyabr 2026 holati)"
+  },
+  {
+   "from_word": 17,
+   "kind": "number",
+   "icon": "passport",
+   "value": 715000,
+   "fmt": "thou",
+   "label": [
+    "o'zbekistonlik Rossiyada",
+    "ishlayapti (1-noyabr)"
+   ],
+   "chip": "−31% bir yilda",
+   "chip_word": 29,
+   "source": "Manba: kun.uz, anhor.uz"
+  },
+  {
+   "from_word": 33,
+   "kind": "number",
+   "icon": "money_up",
+   "value": 8.8,
+   "fmt": "pct1",
+   "prefix": "+",
+   "suffix": "%",
+   "color": [
+    52,
+    211,
+    120
+   ],
+   "label": [
+    "pul o'tkazmalari oshdi",
+    "(yanvar–iyun 2026)"
+   ],
+   "source": "Manba: kun.uz (Markaziy bank ma'lumoti)"
+  },
+  {
+   "from_word": 41,
+   "kind": "number",
+   "icon": "patent",
+   "text": "17-dekabr",
+   "label": [
+    "patent berish tartibi",
+    "o'zgardi"
+   ],
+   "chip": "Avansni vaqtida to'lang!",
+   "chip_word": 48,
+   "source": "Manba: gazeta.uz"
+  },
+  {
+   "from_word": 56,
+   "kind": "number",
+   "icon": "network",
+   "value": 15,
+   "suffix": " idora",
+   "label": [
+    "\"Raqamli profil\" —",
+    "1-dekabrdan ishlayapti"
+   ],
+   "chip": "Har bir jarima ko'rinadi",
+   "chip_word": 68,
+   "chip_color": [
+    200,
+    30,
+    45
+   ],
+   "source": "Manba: kun.uz, Migratsiya agentligi"
+  },
+  {
+   "from_word": 72,
+   "kind": "number",
+   "icon": "bed",
+   "value": 150,
+   "label": [
+    "o'zbek xostelga joylashtirildi",
+    "Moskva, 17-dekabr"
+   ],
+   "chip": "Migratsiya agentligi aralashdi",
+   "chip_word": 86,
+   "chip_color": [
+    30,
+    110,
+    220
+   ],
+   "source": "Manba: gazeta.uz, kun.uz"
+  },
+  {
+   "from_word": 89,
+   "kind": "cta",
+   "line1": "Rossiyada yaqiningiz bormi?",
+   "line2": "Shu videoni unga yuboring!",
+   "source": "Ovoz: sun'iy intellekt (AI)"
+  }
+ ]
+}
