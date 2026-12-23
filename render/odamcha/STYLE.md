@@ -16,3 +16,12 @@ Long videos = mix of two looks, cut together:
 
 Rhythm: hook in B style (0-6 s) -> dialogue scene -> B-style illustration of the fact -> back to dialogue.
 Visual change every 2-4 s; nothing static > 2.5 s. Bottom subtitle pill. Free: everything is drawn in code.
+
+## 16:9 long kit (23 Dec 2026, first used for "Yoqilg'i" long)
+`long_yoqilgi_20261223.py` = reusable 1920x1080 renderer: cached Dada/O'g'il sprites (talk/point/blink/mood),
+4 ink locations (hovli, zapravka, taxi ichi with moving road, kapot), B-scenes (hook_station, nega sunburst, stamp,
+counter, bars, check, priority, queue, regions, phone, thermo, mix, spark gauges, octane, knock, inspect, price,
+sensor, ekonom, cost, month, future, chapter, endscreen), word-synced subtitle pill, chapter tag top-left.
+Pipeline: `*_script.py` (lines) -> ElevenLabs per line (word timings come with generation) -> `*_build.py`
+(PLAN per line: word index -> scene) -> renderer `--render 8` (2 procs, ~6 min for 10 min) -> `long_mix_audio.py`
+(pad bed + pop/thump, -14 LUFS) -> newyear overlay. Voices: see Drive "Taqqos ovozlar".
