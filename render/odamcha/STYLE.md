@@ -25,3 +25,11 @@ sensor, ekonom, cost, month, future, chapter, endscreen), word-synced subtitle p
 Pipeline: `*_script.py` (lines) -> ElevenLabs per line (word timings come with generation) -> `*_build.py`
 (PLAN per line: word index -> scene) -> renderer `--render 8` (2 procs, ~6 min for 10 min) -> `long_mix_audio.py`
 (pad bed + pop/thump, -14 LUFS) -> newyear overlay. Voices: see Drive "Taqqos ovozlar".
+
+## 3. "Akmal" uslubi (egasi 24-dek 2026 tasdiqladi: "zo'r bo'ladi")
+Mo'ylovli dadaga qo'shimcha, videolar bir xil bo'lib qolmasligi uchun.
+- Kod: `render/odamcha/akmal_tirbandlik.py` (draw_akmal, car_rear, traffic, ken, caption).
+- Qahramon: AKMAL — yosh haydovchi/ishchi yigit, qora bomber kurtka, kulrang futbolka, qo'lida soat, mo'ylovsiz, yengil soqol izi. Har videoda bir xil ko'rinish.
+- Ko'rinish: och pastel "komiks" ranglar, siyoh (INK) chiziqlar, shahar fonida sahnalar; haydovchi ko'zidan (POV) kadrlar; kamera sekin suzadi (Ken Burns); kadrlar oq chaqnash bilan almashadi; pastda sariq Anton yozuv-plashka.
+- Mavzular: kundalik hayot va pul: tirbandlik, narxlar, ish, yo'l, Moskva/migrantlik, oilaviy byudjet.
+- Navbat: long videolar navbatma-navbat — bir video "Dada va o'g'il" (+ B variant), keyingisi "Akmal". Shorts ham shunday almashib turadi.
