@@ -34,3 +34,7 @@ Mo'ylovli dadaga qo'shimcha, videolar bir xil bo'lib qolmasligi uchun.
 - Mavzular: kundalik hayot va pul: tirbandlik, narxlar, ish, yo'l, Moskva/migrantlik, oilaviy byudjet.
 - Navbat: long videolar navbatma-navbat — bir video "Dada va o'g'il" (+ B variant), keyingisi "Akmal". Shorts ham shunday almashib turadi.
 - Qo'shimcha sahna (egasi 24-dek: 👍): `render/odamcha/shahar_tepadan.py` — shahar tepadan: tirband prospekt (stop-and-go, stop-chiroqlar), yon ko'cha, piyodalar va zebra, svetofor, tomlar soyasi bilan, kamera sekin uzoqlashadi. Akmal videolarida "establishing shot" sifatida va B variant ichida ham ishlatiladi.
+
+## 4. Shorts formatlari (egasi 25-dek 2026: "chotkiy chiqibdi", "chotkiy qil")
+- "3 SONIYADA TOP: QAYSI QIMMAT?" — `qaysi_qimmat_oyin.py` (seshanba, juma). Narxlar faqat 2 manbadan tekshirilgan, "taxminan" + sana.
+- "QANDAY ISHLAYDI?" — `qanday_ishlaydi_radiator.py`, `qanday_ishlaydi_tandir.py` (chorshanba, shanba): kesma/tepadan reja, oqayotgan zarrachalar, karaoke subtitr (2–3 so'z, joriy so'z sariq ramkada), oxirida "TAQQOS — Qanday ishlaydi? Obuna bo'ling".
