@@ -137,50 +137,88 @@ def shot_b(arm, eyes):
     sx, sy = CW * 0.27, CH * 0.78
     d.ellipse(P(sx - 70, sy - 190, sx + 70, sy + 190), outline=INK, width=30 * S)
     d.ellipse(P(sx - 64, sy - 184, sx + 64, sy + 184), outline=(64, 68, 86), width=18 * S)
-    # Akmal: torso
-    bx, by = CW * 0.78, CH * 0.62
-    d.polygon(P(bx - 230, CH, bx - 200, by, bx - 80, by - 70, bx + 120, by - 70, bx + 230, by + 20, bx + 260, CH), fill=(66, 74, 98), outline=INK, width=LW)
-    d.polygon(P(bx - 40, by - 70, bx + 60, by - 70, bx + 30, by + 60, bx - 10, by + 60), fill=(150, 156, 172), outline=INK, width=LW)  # t-shirt
-    d.line(P(bx - 60, by - 64, bx - 20, by + 200), fill=(44, 50, 70), width=4 * S)  # zip line
-    # left arm to the wheel
-    d.line(P(bx - 170, by + 20, sx + 40, sy - 150), fill=INK, width=74 * S)
-    d.line(P(bx - 170, by + 20, sx + 40, sy - 150), fill=(66, 74, 98), width=62 * S)
-    d.ellipse(P(sx + 5, sy - 190, sx + 85, sy - 112), fill=(234, 196, 168), outline=INK, width=LW)
-    # head
-    hx, hy = bx + 10, by - 230
-    d.rectangle(P(hx - 34, hy + 90, hx + 34, hy + 170), fill=(226, 186, 156), outline=INK, width=LW)  # neck
-    d.ellipse(P(hx - 105, hy - 120, hx + 95, hy + 135), fill=(236, 198, 170), outline=INK, width=LW)
-    d.ellipse(P(hx + 70, hy - 20, hx + 112, hy + 44), fill=(226, 186, 156), outline=INK, width=LW)  # ear
-    hair = P(hx - 112, hy - 20, hx - 100, hy - 110, hx - 40, hy - 150, hx + 40, hy - 150, hx + 100, hy - 100, hx + 104, hy - 20,
-             hx + 70, hy - 60, hx + 20, hy - 80, hx - 30, hy - 70, hx - 80, hy - 40)
-    d.polygon(hair, fill=(52, 44, 50), outline=INK, width=LW)
-    # stubble
-    d.chord(P(hx - 80, hy + 40, hx + 70, hy + 132), 25, 155, fill=(226, 190, 166))
-    # eyes looking down-left at the watch, frowning brows
-    for ex in (hx - 60, hx + 5):
-        if eyes:
-            d.line(P(ex - 18, hy + 8, ex + 18, hy + 8), fill=INK, width=4 * S)
-        else:
-            d.ellipse(P(ex - 18, hy - 8, ex + 18, hy + 20), fill="white", outline=INK, width=3 * S)
-            off = -8 * arm
-            d.ellipse(P(ex - 8 + off, hy + 2 + 6 * arm, ex + 8 + off, hy + 18 + 6 * arm), fill=(40, 34, 40))
-    d.line(P(hx - 86, hy - 28, hx - 34, hy - 16), fill=(52, 44, 50), width=9 * S)   # angry brows
-    d.line(P(hx - 16, hy - 16, hx + 34, hy - 30), fill=(52, 44, 50), width=9 * S)
-    d.line(P(hx - 24, hy + 20, hx - 34, hy + 58), fill=INK, width=3 * S)            # nose
-    d.line(P(hx - 34, hy + 58, hx - 18, hy + 60), fill=INK, width=3 * S)
-    d.arc(P(hx - 60, hy + 80, hx + 10, hy + 110), 200, 340, fill=INK, width=5 * S)   # frown
-    # right arm: elbow on the door, forearm rising to the face, watch
-    ex0, ey0 = bx + 150, by + 120
-    wx = bx - 40 - 180 * arm
-    wy = CH + 40 - (CH + 40 - (by + 70)) * arm
-    d.line(P(bx + 180, by + 10, ex0, ey0), fill=INK, width=80 * S)
-    d.line(P(bx + 180, by + 10, ex0, ey0), fill=(66, 74, 98), width=68 * S)
-    d.line(P(ex0, ey0, wx, wy), fill=INK, width=76 * S)
-    d.line(P(ex0, ey0, wx, wy), fill=(66, 74, 98), width=64 * S)
-    d.ellipse(P(wx - 50, wy - 38, wx + 26, wy + 38), fill=(234, 196, 168), outline=INK, width=LW)  # fist
-    d.rounded_rectangle(P(wx + 10, wy - 34, wx + 46, wy + 34), radius=8 * S, fill=(40, 44, 56), outline=INK, width=LW)  # watch
-    d.ellipse(P(wx + 14, wy - 14, wx + 42, wy + 14), fill=(200, 220, 240))
+    draw_akmal(d, im, CW * 0.78, CH * 0.62, sx, sy, arm, eyes)
     return im
+
+
+JACKET, JACKET_D, SKIN, SKIN_D, HAIR = (62, 70, 96), (48, 55, 78), (236, 198, 170), (218, 176, 148), (46, 38, 44)
+
+
+def limb(d, a, b, w, col):
+    """Arm segment with ink outline and rounded ends."""
+    d.line(P(*a, *b), fill=INK, width=int((w + 12) * S))
+    for x, y in (a, b):
+        d.ellipse(P(x - (w + 12) / 2, y - (w + 12) / 2, x + (w + 12) / 2, y + (w + 12) / 2), fill=INK)
+    d.line(P(*a, *b), fill=col, width=int(w * S))
+    for x, y in (a, b):
+        d.ellipse(P(x - w / 2, y - w / 2, x + w / 2, y + w / 2), fill=col)
+
+
+def draw_akmal(d, im, bx, by, sx, sy, arm, eyes):
+    """Akmal, 3/4 view: sloped rounded shoulders, short neck, jaw line, bomber jacket with ribbed collar."""
+    # left arm (far side) to the wheel, behind the body
+    limb(d, (bx - 190, by + 40), (bx - 270, by + 160), 70, JACKET_D)
+    limb(d, (bx - 270, by + 160), (sx + 45, sy - 150), 60, JACKET_D)
+    d.ellipse(P(sx + 8, sy - 188, sx + 84, sy - 112), fill=SKIN, outline=INK, width=LW)
+    # torso: rounded shoulders (wide ellipse) + body, drawn outlined then filled to hide the seam
+    sh = (bx - 265, by - 50, bx + 285, by + 170)
+    body = (bx - 240, by + 50, bx + 280, CH + 40)
+    d.ellipse(P(*sh), outline=INK, width=LW * 2)
+    d.rectangle(P(*body), outline=INK, width=LW)
+    d.ellipse(P(sh[0] + 5, sh[1] + 5, sh[2] - 5, sh[3] - 5), fill=JACKET)
+    d.rectangle(P(body[0] + 5, body[1], body[2] - 5, CH + 40), fill=JACKET)
+    # soft fold shadows and the zip
+    d.line(P(bx - 120, by + 120, bx - 140, CH), fill=JACKET_D, width=10 * S)
+    d.line(P(bx + 150, by + 100, bx + 175, CH), fill=JACKET_D, width=10 * S)
+    d.line(P(bx + 5, by + 30, bx - 15, CH), fill=(36, 42, 60), width=5 * S)
+    # t-shirt V and ribbed collar
+    d.polygon(P(bx - 55, by - 18, bx + 65, by - 18, bx + 5, by + 70), fill=(150, 156, 172), outline=INK, width=LW)
+    for side in (-1, 1):
+        cx = bx + 5 + side * 62
+        d.polygon(P(cx - 42, by - 30, cx + 42, by - 30, cx + side * 30, by + 22, cx - side * 6, by + 30), fill=JACKET_D, outline=INK, width=LW)
+        for k in range(3):
+            d.line(P(cx - 30 + k * 26, by - 26, cx - 22 + k * 26 + side * 8, by + 18), fill=(40, 46, 64), width=2 * S)
+    # neck (short, with shadow under the jaw)
+    hx, hy = bx + 8, by - 182
+    d.rounded_rectangle(P(hx - 46, hy + 105, hx + 40, by - 10), radius=16 * S, fill=SKIN_D, outline=INK, width=LW)
+    # head: cranium + jaw
+    d.ellipse(P(hx - 100, hy - 128, hx + 96, hy + 92), fill=SKIN, outline=INK, width=LW)
+    d.polygon(P(hx - 96, hy + 10, hx + 92, hy + 10, hx + 74, hy + 98, hx + 20, hy + 138, hx - 36, hy + 136, hx - 84, hy + 92), fill=SKIN, outline=INK, width=LW)
+    d.rectangle(P(hx - 90, hy - 10, hx + 86, hy + 30), fill=SKIN)  # hide the seam
+    d.line(P(hx - 99, hy + 0, hx - 96, hy + 30), fill=INK, width=LW)
+    d.line(P(hx + 95, hy + 0, hx + 92, hy + 30), fill=INK, width=LW)
+    d.ellipse(P(hx + 72, hy - 20, hx + 112, hy + 46), fill=SKIN_D, outline=INK, width=LW)  # ear
+    # light stubble along the jaw
+    d.polygon(P(hx - 70, hy + 92, hx - 30, hy + 128, hx + 20, hy + 130, hx + 66, hy + 94, hx + 40, hy + 112, hx - 40, hy + 112), fill=(222, 186, 162))
+    # hair: volume on top, short sides, a few strands forward
+    d.polygon(P(hx - 106, hy - 8, hx - 112, hy - 70, hx - 80, hy - 128, hx - 20, hy - 160, hx + 50, hy - 154, hx + 96, hy - 116,
+                hx + 108, hy - 40, hx + 96, hy - 6, hx + 82, hy - 62, hx + 30, hy - 86, hx - 10, hy - 74, hx - 50, hy - 92, hx - 84, hy - 58),
+              fill=HAIR, outline=INK, width=LW)
+    for x0, x1 in ((-40, -66), (0, -18), (40, 28)):
+        d.line(P(hx + x0, hy - 120, hx + x1, hy - 78), fill=(78, 66, 72), width=4 * S)
+    # face
+    for ex in (hx - 58, hx + 8):
+        if eyes:
+            d.arc(P(ex - 18, hy + 0, ex + 18, hy + 18), 0, 180, fill=INK, width=4 * S)
+        else:
+            d.ellipse(P(ex - 17, hy - 6, ex + 17, hy + 18), fill="white", outline=INK, width=3 * S)
+            off = -7 * arm
+            d.ellipse(P(ex - 8 + off, hy + 1 + 5 * arm, ex + 7 + off, hy + 16 + 5 * arm), fill=(40, 34, 40))
+    d.line(P(hx - 84, hy - 24, hx - 36, hy - 12), fill=HAIR, width=10 * S)
+    d.line(P(hx - 12, hy - 12, hx + 34, hy - 26), fill=HAIR, width=10 * S)
+    d.line(P(hx - 24, hy + 16, hx - 34, hy + 58), fill=INK, width=3 * S)
+    d.arc(P(hx - 44, hy + 46, hx - 18, hy + 66), 90, 200, fill=INK, width=3 * S)
+    d.arc(P(hx - 60, hy + 84, hx + 6, hy + 112), 200, 340, fill=INK, width=5 * S)
+    # right (near) arm: shoulder -> elbow resting on the door -> forearm up to the watch
+    sxr, syr = bx + 215, by + 60
+    ex0, ey0 = bx + 150, by + 210
+    wx = bx - 20 - 170 * arm
+    wy = CH + 60 - (CH + 60 - (by + 80)) * arm
+    limb(d, (sxr, syr), (ex0, ey0), 74, JACKET)
+    limb(d, (ex0, ey0), (wx + 20, wy), 66, JACKET)
+    d.ellipse(P(wx - 52, wy - 40, wx + 22, wy + 40), fill=SKIN, outline=INK, width=LW)
+    d.rounded_rectangle(P(wx + 8, wy - 36, wx + 46, wy + 36), radius=9 * S, fill=(40, 44, 56), outline=INK, width=LW)
+    d.ellipse(P(wx + 13, wy - 15, wx + 41, wy + 15), fill=(200, 220, 240))
 
 
 def down(im):
