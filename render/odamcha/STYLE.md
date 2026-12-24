@@ -33,3 +33,4 @@ Mo'ylovli dadaga qo'shimcha, videolar bir xil bo'lib qolmasligi uchun.
 - Ko'rinish: och pastel "komiks" ranglar, siyoh (INK) chiziqlar, shahar fonida sahnalar; haydovchi ko'zidan (POV) kadrlar; kamera sekin suzadi (Ken Burns); kadrlar oq chaqnash bilan almashadi; pastda sariq Anton yozuv-plashka.
 - Mavzular: kundalik hayot va pul: tirbandlik, narxlar, ish, yo'l, Moskva/migrantlik, oilaviy byudjet.
 - Navbat: long videolar navbatma-navbat — bir video "Dada va o'g'il" (+ B variant), keyingisi "Akmal". Shorts ham shunday almashib turadi.
+- Qo'shimcha sahna (egasi 24-dek: 👍): `render/odamcha/shahar_tepadan.py` — shahar tepadan: tirband prospekt (stop-and-go, stop-chiroqlar), yon ko'cha, piyodalar va zebra, svetofor, tomlar soyasi bilan, kamera sekin uzoqlashadi. Akmal videolarida "establishing shot" sifatida va B variant ichida ham ishlatiladi.
