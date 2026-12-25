@@ -112,8 +112,8 @@ def sc_hook_gold(img, t, lt, dur, a):
     d.polygon([(1700, ay), (1780, ay), (1780, ay + 260), (1840, ay + 260), (1740, ay + 380), (1640, ay + 260), (1700, ay + 260)],
               fill=RED, outline=INK, width=6)
     akmal(img, 470, 1190, 1.02, 'shock', TLG.mouth(t) if TLG else 0, 'shrug', t)
-    pop(img, a.get('l1', "OLTIN −71%"), 1180, 170, 200, lt, 0.0, RED, WHITE, start=0.9, maxw=1050)
-    pop(img, a.get('l2', "PUL QAYERDAN?!"), 1180, 370, 150, lt, 0.0, WHITE, (15, 12, 20), start=0.9, maxw=1050)
+    pop(img, a.get("l1", "OLTIN −71%"), 1120, 170, 200, lt, 0.0, RED, WHITE, start=0.9, maxw=960)
+    pop(img, a.get("l2", "PUL QAYERDAN?!"), 1120, 370, 150, lt, 0.0, WHITE, (15, 12, 20), start=0.9, maxw=960)
     for i in range(7):                                          # coins popping
         st = 0.1 + i * 0.25
         if lt > st:

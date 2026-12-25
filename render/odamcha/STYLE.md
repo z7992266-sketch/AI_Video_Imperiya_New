@@ -38,3 +38,10 @@ Mo'ylovli dadaga qo'shimcha, videolar bir xil bo'lib qolmasligi uchun.
 ## 4. Shorts formatlari (egasi 25-dek 2026: "chotkiy chiqibdi", "chotkiy qil")
 - "3 SONIYADA TOP: QAYSI QIMMAT?" — `qaysi_qimmat_oyin.py` (seshanba, juma). Narxlar faqat 2 manbadan tekshirilgan, "taxminan" + sana.
 - "QANDAY ISHLAYDI?" — `qanday_ishlaydi_radiator.py`, `qanday_ishlaydi_tandir.py` (chorshanba, shanba): kesma/tepadan reja, oqayotgan zarrachalar, karaoke subtitr (2–3 so'z, joriy so'z sariq ramkada), oxirida "TAQQOS — Qanday ishlaydi? Obuna bo'ling".
+
+## 5. "Iqtisod: nega?" (Juma long, 25-dek 2026 dan; host AKMAL)
+- `akmal_tik.py` — Akmal TIK turgan holda (to'liq bo'y): moods n/shock/happy/think/worry, arm down/point/shrug/watch/wave, gapirish (og'iz 4 bosqich), cache.
+- `iqtisod_joylar.py` — 8 ta pastel joy + animatsiya: kitchen (stol/hisoblar, fg), bazaar, bank (pul sanash mashinasi), railway (poyezd + kran), cotton (dala + fabrika tutuni), factory (g'altaklar, konveyerda futbolkalar), oldcity (turistlar, samolyot), build (qurilish krani).
+- `long_iqtisod_20261225.py` — renderer: host shotlar + B-sahnalar (hook_gold, five, gold_stacks, versus, flow, wallet, tourists, train, chain, pie, scale, rows, future, question, city, endscreen); belgi-plashka zoomdan keyin chiziladi.
+- Pipeline: `_script.py` (har bob = bitta ElevenLabs take) -> `_build.py` (so'z indeksi bo'yicha PLAN, TTS so'zlari bo'lmasa STT + difflib) -> render (2 proc, ~6 daq/8 daq) -> `_mix.py` (pad + yengil whoosh/pop/thump, -14 LUFS) -> archa overlay bir passda (veryfast crf 26, < 95 MB).
+- Ovoz: AKMAL = xYNr7ASOv9x4zO9QtMy8 (Drive "Taqqos ovozlar — AKMAL").
